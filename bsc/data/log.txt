@@ -1,16 +1,3 @@
-2026-11-29 21:23:53,879 tick equity=790.76 pnl=-209.24 head=136429849 v3=879.15 conf=993.62 gmgn=1000.0
-2026-11-29 21:24:15,887 {'ts': 1795958632, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x15750228ded994b8b0fdf71651eb51c506617777', 'tx': '0x751edec8a617773b965f960ea149622ca37b279a4e6dcde369282435b7bcbc7e', 'action': 'skip-noprice'}
-2026-11-29 21:24:16,107 {'ts': 1795958641, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x15750228ded994b8b0fdf71651eb51c506617777', 'tx': '0x733daec0d19211198a01d309598179555026d266a126f538da16b35cdfb69be7', 'action': 'skip-noprice'}
-2026-11-29 21:24:21,514 tick equity=790.76 pnl=-209.24 head=136429916 v3=879.15 conf=993.62 gmgn=1000.0
-2026-11-29 21:24:47,353 tick equity=790.76 pnl=-209.24 head=136429978 v3=879.15 conf=993.62 gmgn=1000.0
-2026-11-29 21:25:08,863 {'ts': 1795958695, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'SELL', 'token': '0x15750228ded994b8b0fdf71651eb51c506617777', 'tx': '0x0ee10043dfab3ddeac8aa367ab31b7dd8b3f0ccf2ae2e8f43ac2e87f3f9d45f6', 'action': 'skip-noprice'}
-2026-11-29 21:25:12,674 V3-RISK BNBunnies 0x3194e80ab4429407c3cd57e3d3ff2b477bf07777 PASS info: dev holds 0.0%; info: 开发者历史 0xf27e24… prior=199 dead=9/20 (45%)
-2026-11-29 21:25:12,674 V3 {'ts': 1795958692, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x3194e80ab4429407c3cd57e3d3ff2b477bf07777', 'sym': 'BNBunnies', 'price': 7.659e-05, 'action': 'buy', 'stake': 10.0}
-2026-11-29 21:25:12,840 V3 {'ts': 1795958695, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x3194e80ab4429407c3cd57e3d3ff2b477bf07777', 'sym': 'BNBunnies', 'price': 7.659e-05, 'action': 'skip-dup', 'reasons': ['already holding this token']}
-2026-11-29 21:25:15,615 tick equity=790.76 pnl=-209.24 head=136430035 v3=878.37 conf=993.62 gmgn=1000.0
-2026-11-29 21:25:37,726 V3 {'ts': 1795958713, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0xdde27483de8c958e4d2657d64eb7551717457777', 'sym': 'SpaceXCoin', 'price': 0.0003594, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史 0xcec053… prior=8 dead=0/8 (0%)']}
-2026-11-29 21:25:42,973 tick equity=790.76 pnl=-209.24 head=136430098 v3=879.35 conf=993.62 gmgn=1000.0
-2026-11-29 21:26:04,363 V3 {'ts': 1795958742, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x2a7d54a1c7629f0b632d66cd503757d28c9c7777', 'sym': 'ELON6900', 'price': 2.198503603e-05, 'action': 'skip-liq'}
 2026-11-29 21:26:09,082 tick equity=790.76 pnl=-209.24 head=136430159 v3=879.35 conf=993.62 gmgn=1000.0
 2026-11-29 21:26:33,344 tick equity=790.76 pnl=-209.24 head=136430217 v3=878.17 conf=993.62 gmgn=1000.0
 2026-11-29 21:26:57,058 tick equity=790.76 pnl=-209.24 head=136430271 v3=878.68 conf=993.62 gmgn=1000.0
@@ -298,3 +285,16 @@
 2026-11-29 22:40:46,937 V3 filter: 15 wallets failed, retry in 600s
 2026-11-29 22:40:59,563 tick equity=790.76 pnl=-209.24 head=136440139 v3=877.68 conf=993.62 gmgn=1000.0
 2026-11-29 22:41:22,179 tick equity=790.76 pnl=-209.24 head=136440188 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:41:45,480 tick equity=790.76 pnl=-209.24 head=136440238 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:42:09,190 tick equity=790.76 pnl=-209.24 head=136440290 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:42:32,134 tick equity=790.76 pnl=-209.24 head=136440342 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:42:54,672 tick equity=790.76 pnl=-209.24 head=136440393 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:43:16,947 tick equity=790.76 pnl=-209.24 head=136440443 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:43:38,379 tick equity=790.76 pnl=-209.24 head=136440493 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:44:00,790 tick equity=790.76 pnl=-209.24 head=136440540 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:44:22,500 tick equity=790.76 pnl=-209.24 head=136440590 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:44:43,479 tick equity=790.76 pnl=-209.24 head=136440639 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:45:05,282 tick equity=790.76 pnl=-209.24 head=136440685 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:45:26,913 tick equity=790.76 pnl=-209.24 head=136440732 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:45:49,899 tick equity=790.76 pnl=-209.24 head=136440780 v3=877.68 conf=993.62 gmgn=1000.0
+2026-11-29 22:46:11,409 tick equity=790.76 pnl=-209.24 head=136440831 v3=877.68 conf=993.62 gmgn=1000.0
