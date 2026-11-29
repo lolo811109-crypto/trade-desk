@@ -1,20 +1,3 @@
-2026-11-29 17:50:32,349 tick equity=790.76 pnl=-209.24 head=136401431 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:50:53,226 tick equity=790.76 pnl=-209.24 head=136401479 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:51:01,760 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-11-29 17:51:01,760 V3 filter: 15 wallets failed, retry in 600s
-2026-11-29 17:51:14,613 tick equity=790.76 pnl=-209.24 head=136401526 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:51:37,125 tick equity=790.76 pnl=-209.24 head=136401573 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:51:59,217 tick equity=790.76 pnl=-209.24 head=136401623 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:52:21,362 tick equity=790.76 pnl=-209.24 head=136401672 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:52:22,575 DEVHIST chunk err 136401546-136401680 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-11-29 17:52:43,000 tick equity=790.76 pnl=-209.24 head=136401722 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:53:05,360 tick equity=790.76 pnl=-209.24 head=136401770 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:53:27,474 tick equity=790.76 pnl=-209.24 head=136401820 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:53:49,789 tick equity=790.76 pnl=-209.24 head=136401869 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:54:11,078 tick equity=790.76 pnl=-209.24 head=136401918 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:54:32,460 tick equity=790.76 pnl=-209.24 head=136401966 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:54:55,012 tick equity=790.76 pnl=-209.24 head=136402013 v3=879.94 conf=993.62 gmgn=1000.0
-2026-11-29 17:55:17,259 tick equity=790.76 pnl=-209.24 head=136402064 v3=879.94 conf=993.62 gmgn=1000.0
 2026-11-29 17:55:40,186 tick equity=790.76 pnl=-209.24 head=136402113 v3=879.94 conf=993.62 gmgn=1000.0
 2026-11-29 17:56:01,638 tick equity=790.76 pnl=-209.24 head=136402164 v3=879.94 conf=993.62 gmgn=1000.0
 2026-11-29 17:56:23,226 tick equity=790.76 pnl=-209.24 head=136402211 v3=879.94 conf=993.62 gmgn=1000.0
@@ -298,3 +281,20 @@
 2026-11-29 19:13:00,270 V3 filter error 0x329ca263df30c3e506c39081403ec95d5942ece8 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
 2026-11-29 19:13:09,889 tick equity=790.76 pnl=-209.24 head=136412440 v3=879.94 conf=993.62 gmgn=1000.0
 2026-11-29 19:13:31,914 tick equity=790.76 pnl=-209.24 head=136412490 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:13:42,371 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-11-29 19:13:42,372 V3 filter: 15 wallets failed, retry in 600s
+2026-11-29 19:13:53,536 tick equity=790.76 pnl=-209.24 head=136412539 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:14:15,532 tick equity=790.76 pnl=-209.24 head=136412587 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:14:37,094 tick equity=790.76 pnl=-209.24 head=136412636 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:15:00,043 tick equity=790.76 pnl=-209.24 head=136412684 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:15:22,601 tick equity=790.76 pnl=-209.24 head=136412735 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:15:45,552 tick equity=790.76 pnl=-209.24 head=136412785 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:16:08,425 V3-RISK 大黄 0x112304e8047fc38e36d9fe1bfacedd6922957777 KILL LP only 0% locked/burned; info: dev holds 0.0%; 开发者历史大多归零 14/20 (≥60%, n≥3) creator 0x78929c49
+2026-11-29 19:16:08,427 V3 {'ts': 1795950959, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x112304e8047fc38e36d9fe1bfacedd6922957777', 'sym': '大黄', 'price': 7.484e-05, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', '开发者历史大多归零 14/20 (≥60%, n≥3) creator 0x78929c49']}
+2026-11-29 19:16:10,225 tick equity=790.76 pnl=-209.24 head=136412836 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:16:32,572 tick equity=790.76 pnl=-209.24 head=136412891 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:16:55,280 tick equity=790.76 pnl=-209.24 head=136412940 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:17:17,480 tick equity=790.76 pnl=-209.24 head=136412991 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:17:39,259 tick equity=790.76 pnl=-209.24 head=136413039 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:18:02,012 tick equity=790.76 pnl=-209.24 head=136413087 v3=879.94 conf=993.62 gmgn=1000.0
+2026-11-29 19:18:23,920 tick equity=790.76 pnl=-209.24 head=136413138 v3=879.94 conf=993.62 gmgn=1000.0
