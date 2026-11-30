@@ -1,16 +1,3 @@
-2026-11-30 23:11:24,308 V3 filter error 0xdf579d27140000251421f3bb2b4ed43835eb3b6b RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-11-30 23:11:41,046 tick equity=790.76 pnl=-209.24 head=136636007 v3=875.41 conf=993.62 gmgn=1000.0
-2026-11-30 23:12:06,401 V3 filter error 0x329ca263df30c3e506c39081403ec95d5942ece8 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-11-30 23:12:08,234 tick equity=790.76 pnl=-209.24 head=136636068 v3=875.41 conf=993.62 gmgn=1000.0
-2026-11-30 23:12:33,643 tick equity=790.76 pnl=-209.24 head=136636129 v3=875.41 conf=993.62 gmgn=1000.0
-2026-11-30 23:12:40,040 DEVHIST chunk err 136636021-136636154 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-11-30 23:12:48,497 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-11-30 23:12:48,497 V3 filter: 15 wallets failed, retry in 600s
-2026-11-30 23:12:58,057 V3-RISK TCC 0x5dca35e149721d7fa598fdb6f239f5e3e4227777 KILL buy_tax unknown; sell_tax unknown; dev holds 92% (>18%) creator 0xe2ce; info: 开发者历史未知
-2026-11-30 23:12:58,058 V3 {'ts': 1796051573, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x5dca35e149721d7fa598fdb6f239f5e3e4227777', 'sym': 'TCC', 'price': 0.0004588, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'dev holds 92% (>18%) creator 0xe2ce', 'info: 开发者历史未知']}
-2026-11-30 23:13:04,836 tick equity=790.76 pnl=-209.24 head=136636185 v3=875.41 conf=993.62 gmgn=1000.0
-2026-11-30 23:13:35,248 tick equity=790.76 pnl=-209.24 head=136636255 v3=875.41 conf=993.62 gmgn=1000.0
-2026-11-30 23:14:06,630 tick equity=790.76 pnl=-209.24 head=136636322 v3=875.41 conf=993.62 gmgn=1000.0
 2026-11-30 23:14:36,712 tick equity=790.76 pnl=-209.24 head=136636392 v3=875.41 conf=993.62 gmgn=1000.0
 2026-11-30 23:14:41,830 DEVHIST chunk err 136636291-136636425 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
 2026-11-30 23:15:06,047 tick equity=790.76 pnl=-209.24 head=136636459 v3=875.41 conf=993.62 gmgn=1000.0
@@ -298,3 +285,16 @@
 2026-12-01 00:17:47,980 V3 {'ts': 1796055442, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x2a7d54a1c7629f0b632d66cd503757d28c9c7777', 'sym': 'ELON6900', 'price': 6.204e-05, 'action': 'skip-liq'}
 2026-12-01 00:17:49,414 tick equity=790.76 pnl=-209.24 head=136644830 v3=874.62 conf=991.96 gmgn=1000.0
 2026-12-01 00:18:12,864 tick equity=790.76 pnl=-209.24 head=136644882 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:18:37,328 tick equity=790.76 pnl=-209.24 head=136644934 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:19:02,196 tick equity=790.76 pnl=-209.24 head=136644988 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:19:24,956 tick equity=790.76 pnl=-209.24 head=136645044 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:19:47,941 tick equity=790.76 pnl=-209.24 head=136645094 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:20:11,534 tick equity=790.76 pnl=-209.24 head=136645145 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:20:34,959 tick equity=790.76 pnl=-209.24 head=136645198 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:20:58,183 tick equity=790.76 pnl=-209.24 head=136645250 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:21:20,355 tick equity=790.76 pnl=-209.24 head=136645301 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:21:43,407 tick equity=790.76 pnl=-209.24 head=136645351 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:22:06,106 tick equity=790.76 pnl=-209.24 head=136645402 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:22:28,260 tick equity=790.76 pnl=-209.24 head=136645452 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:22:52,233 tick equity=790.76 pnl=-209.24 head=136645502 v3=874.62 conf=991.96 gmgn=1000.0
+2026-12-01 00:23:15,396 tick equity=790.76 pnl=-209.24 head=136645555 v3=874.62 conf=991.96 gmgn=1000.0
