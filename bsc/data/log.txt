@@ -1,19 +1,3 @@
-2026-12-01 20:00:26,165 tick equity=790.76 pnl=-209.24 head=136802463 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:00:47,025 tick equity=790.76 pnl=-209.24 head=136802510 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:01:08,262 tick equity=790.76 pnl=-209.24 head=136802556 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:01:29,281 tick equity=790.76 pnl=-209.24 head=136802603 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:01:50,510 tick equity=790.76 pnl=-209.24 head=136802650 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:02:11,729 tick equity=790.76 pnl=-209.24 head=136802697 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:02:32,599 tick equity=790.76 pnl=-209.24 head=136802744 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:02:53,292 tick equity=790.76 pnl=-209.24 head=136802791 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:03:14,046 tick equity=790.76 pnl=-209.24 head=136802835 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:03:34,633 tick equity=790.76 pnl=-209.24 head=136802881 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:03:42,609 DEVHIST chunk err 136802768-136802900 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-01 20:03:55,200 tick equity=790.76 pnl=-209.24 head=136802927 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:04:15,599 tick equity=790.76 pnl=-209.24 head=136802973 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:04:36,457 tick equity=790.76 pnl=-209.24 head=136803018 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:04:57,294 tick equity=790.76 pnl=-209.24 head=136803064 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:05:18,127 tick equity=790.76 pnl=-209.24 head=136803111 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 20:05:41,631 V3-RISK KPR 0xcd766ce039d03d095e3e6f843f0293088fe579de KILL buy_tax unknown; sell_tax unknown; owner can modify balances; has blacklist; LP only 0% locked/burned; info: dev holds 0.0%; info: 开发者历史样本不足 n=0 (<3)
 2026-12-01 20:05:41,632 V3 {'ts': 1796126721, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0xcd766ce039d03d095e3e6f843f0293088fe579de', 'sym': 'KPR', 'price': 0.0004479, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'owner can modify balances', 'has blacklist', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
 2026-12-01 20:05:42,433 tick equity=790.76 pnl=-209.24 head=136803157 v3=869.39 conf=991.96 gmgn=1000.0
@@ -298,3 +282,19 @@
 2026-12-01 21:35:59,622 tick equity=790.76 pnl=-209.24 head=136815175 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 21:36:21,033 tick equity=790.76 pnl=-209.24 head=136815224 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 21:36:42,013 tick equity=790.76 pnl=-209.24 head=136815271 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:37:03,732 tick equity=790.76 pnl=-209.24 head=136815318 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:37:24,883 tick equity=790.76 pnl=-209.24 head=136815365 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:37:46,517 tick equity=790.76 pnl=-209.24 head=136815412 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:38:07,624 tick equity=790.76 pnl=-209.24 head=136815460 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:38:29,154 tick equity=790.76 pnl=-209.24 head=136815507 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:38:46,601 DEVHIST chunk err 136815416-136815549 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-01 21:38:50,880 tick equity=790.76 pnl=-209.24 head=136815555 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:39:12,521 tick equity=790.76 pnl=-209.24 head=136815603 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:39:33,644 tick equity=790.76 pnl=-209.24 head=136815651 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:39:55,345 tick equity=790.76 pnl=-209.24 head=136815698 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:40:17,202 tick equity=790.76 pnl=-209.24 head=136815747 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:40:38,378 tick equity=790.76 pnl=-209.24 head=136815795 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:40:59,219 tick equity=790.76 pnl=-209.24 head=136815842 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:41:20,114 tick equity=790.76 pnl=-209.24 head=136815889 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:41:41,495 tick equity=790.76 pnl=-209.24 head=136815935 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:41:49,366 DEVHIST chunk err 136815821-136815956 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
