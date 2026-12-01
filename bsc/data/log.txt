@@ -1,21 +1,3 @@
-2026-12-01 22:10:47,483 tick equity=790.76 pnl=-209.24 head=136819811 v3=868.83 conf=991.96 gmgn=1000.0
-2026-12-01 22:11:08,821 tick equity=790.76 pnl=-209.24 head=136819860 v3=868.83 conf=991.96 gmgn=1000.0
-2026-12-01 22:11:09,468 DEVHIST chunk err 136819730-136819864 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-01 22:11:29,101 V3-ENTRY KILL LEMX 0x2da91257961b87e69fa13b2e20931d517dc97597 liq $16,021 < $20,000 v2 floor
-2026-12-01 22:11:29,102 V3 {'ts': 1796134286, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x2da91257961b87e69fa13b2e20931d517dc97597', 'sym': 'LEMX', 'price': 0.008202, 'action': 'skip-liqfloor', 'reasons': ['liq $16,021 < $20,000 v2 floor']}
-2026-12-01 22:11:29,289 V3 {'ts': 1796134286, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0xbe8cdcfa88e99d9d3ee9421043f7dfd1b7777777', 'sym': 'L7', 'price': 0.008168, 'action': 'skip-dup', 'reasons': ['already holding this token']}
-2026-12-01 22:11:30,415 tick equity=790.76 pnl=-209.24 head=136819907 v3=868.83 conf=991.96 gmgn=1000.0
-2026-12-01 22:11:50,658 V3 {'ts': 1796134298, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0xbe8cdcfa88e99d9d3ee9421043f7dfd1b7777777', 'sym': 'L7', 'price': 0.008168, 'action': 'skip-dup', 'reasons': ['already holding this token']}
-2026-12-01 22:11:51,582 tick equity=790.76 pnl=-209.24 head=136819955 v3=868.83 conf=991.96 gmgn=1000.0
-2026-12-01 22:12:12,751 tick equity=790.76 pnl=-209.24 head=136820002 v3=869.09 conf=991.96 gmgn=1000.0
-2026-12-01 22:12:34,141 tick equity=790.76 pnl=-209.24 head=136820049 v3=869.09 conf=991.96 gmgn=1000.0
-2026-12-01 22:12:56,182 tick equity=790.76 pnl=-209.24 head=136820096 v3=869.1 conf=991.96 gmgn=1000.0
-2026-12-01 22:13:11,213 DEVHIST chunk err 136820001-136820134 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-01 22:13:17,643 tick equity=790.76 pnl=-209.24 head=136820146 v3=869.1 conf=991.96 gmgn=1000.0
-2026-12-01 22:13:39,377 tick equity=790.76 pnl=-209.24 head=136820194 v3=869.1 conf=991.96 gmgn=1000.0
-2026-12-01 22:14:00,574 tick equity=790.76 pnl=-209.24 head=136820240 v3=869.1 conf=991.96 gmgn=1000.0
-2026-12-01 22:14:22,383 tick equity=790.76 pnl=-209.24 head=136820288 v3=869.1 conf=991.96 gmgn=1000.0
-2026-12-01 22:14:43,354 tick equity=790.76 pnl=-209.24 head=136820337 v3=869.1 conf=991.96 gmgn=1000.0
 2026-12-01 22:15:04,409 tick equity=790.76 pnl=-209.24 head=136820383 v3=869.1 conf=991.96 gmgn=1000.0
 2026-12-01 22:15:25,471 tick equity=790.76 pnl=-209.24 head=136820430 v3=869.1 conf=991.96 gmgn=1000.0
 2026-12-01 22:15:46,944 tick equity=790.76 pnl=-209.24 head=136820477 v3=869.1 conf=991.96 gmgn=1000.0
@@ -298,3 +280,21 @@
 2026-12-01 23:43:16,659 tick equity=790.76 pnl=-209.24 head=136832136 v3=868.95 conf=991.96 gmgn=1000.0
 2026-12-01 23:43:37,817 tick equity=790.76 pnl=-209.24 head=136832185 v3=868.95 conf=991.96 gmgn=1000.0
 2026-12-01 23:43:58,980 tick equity=790.76 pnl=-209.24 head=136832232 v3=868.95 conf=991.96 gmgn=1000.0
+2026-12-01 23:44:17,402 DEVHIST chunk err 136832142-136832275 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-01 23:44:19,746 tick equity=790.76 pnl=-209.24 head=136832279 v3=868.95 conf=991.96 gmgn=1000.0
+2026-12-01 23:44:40,932 tick equity=790.76 pnl=-209.24 head=136832325 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:45:02,091 tick equity=790.76 pnl=-209.24 head=136832372 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:45:23,403 tick equity=790.76 pnl=-209.24 head=136832417 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:45:44,200 tick equity=790.76 pnl=-209.24 head=136832464 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:46:05,954 V3 {'ts': 1796139965, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'SELL', 'token': '0x23d3f4eaaa515403c6765bb623f287a8cca28f2b', 'sym': 'BROCCOLI', 'price': 0.002457, 'action': 'time_stop_60m', 'proceeds': 9.82, 'pnl': -0.18}
+2026-12-01 23:46:06,185 tick equity=790.76 pnl=-209.24 head=136832511 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:46:27,136 tick equity=790.76 pnl=-209.24 head=136832560 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:46:48,006 tick equity=790.76 pnl=-209.24 head=136832606 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:47:08,425 V3-ENTRY KILL LEMX 0x2da91257961b87e69fa13b2e20931d517dc97597 liq $15,503 < $20,000 v2 floor
+2026-12-01 23:47:08,426 V3 {'ts': 1796140023, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x2da91257961b87e69fa13b2e20931d517dc97597', 'sym': 'LEMX', 'price': 0.007675, 'action': 'skip-liqfloor', 'reasons': ['liq $15,503 < $20,000 v2 floor']}
+2026-12-01 23:47:09,184 tick equity=790.76 pnl=-209.24 head=136832653 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:47:30,282 tick equity=790.76 pnl=-209.24 head=136832700 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:47:51,457 tick equity=790.76 pnl=-209.24 head=136832747 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:48:12,792 tick equity=790.76 pnl=-209.24 head=136832794 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:48:33,563 tick equity=790.76 pnl=-209.24 head=136832841 v3=868.97 conf=991.96 gmgn=1000.0
+2026-12-01 23:48:54,487 tick equity=790.76 pnl=-209.24 head=136832887 v3=868.97 conf=991.96 gmgn=1000.0
