@@ -1,18 +1,3 @@
-2026-12-01 13:52:56,442 tick equity=790.76 pnl=-209.24 head=136753484 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:53:18,203 tick equity=790.76 pnl=-209.24 head=136753531 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:53:39,385 tick equity=790.76 pnl=-209.24 head=136753580 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:54:00,651 tick equity=790.76 pnl=-209.24 head=136753627 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:54:21,373 V3 {'ts': 1796104446, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xba7bb6066cb33f3cd01aea229d4f7138fa3affff', 'sym': 'Froggie', 'price': 1.467747878e-05, 'action': 'skip-liq'}
-2026-12-01 13:54:22,017 V3-RISK TENCENTB 0x05296f8ede17a56ff900213b5a973f280f94a599 KILL top10 holders 100%; LP only 0% locked/burned; info: dev holds 0.0%; info: 开发者历史样本不足 n=0 (<3)
-2026-12-01 13:54:22,017 V3 {'ts': 1796104446, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x05296f8ede17a56ff900213b5a973f280f94a599', 'sym': 'TENCENTB', 'price': 45.11, 'action': 'kill-risk', 'reasons': ['top10 holders 100%', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
-2026-12-01 13:54:22,755 tick equity=790.76 pnl=-209.24 head=136753674 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:54:44,306 tick equity=790.76 pnl=-209.24 head=136753723 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:55:05,379 tick equity=790.76 pnl=-209.24 head=136753771 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:55:27,259 tick equity=790.76 pnl=-209.24 head=136753818 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:55:47,850 V3 {'ts': 1796104533, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xa85ffb4eac4204ac97bd233b7a6f3c75cab1ffff', 'sym': 'WCI6900', 'price': 5.660210656e-06, 'action': 'skip-liq'}
-2026-12-01 13:55:47,937 V3 {'ts': 1796104533, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x05296f8ede17a56ff900213b5a973f280f94a599', 'sym': 'TENCENTB', 'price': 45.12, 'action': 'kill-risk', 'reasons': ['top10 holders 100%', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
-2026-12-01 13:55:48,751 tick equity=790.76 pnl=-209.24 head=136753866 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 13:56:10,135 tick equity=790.76 pnl=-209.24 head=136753914 v3=869.71 conf=991.96 gmgn=1000.0
 2026-12-01 13:56:34,264 V3-RISK Froggie 0x43763504c30c109306dfb2def93e3aa4c8557777 KILL buy_tax unknown; sell_tax unknown; top10 holders 83%; info: dev holds 6.0%; 开发者历史大多归零 13/20 (≥60%, n≥3) creator 0x4192a810
 2026-12-01 13:56:34,265 V3 {'ts': 1796104585, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x43763504c30c109306dfb2def93e3aa4c8557777', 'sym': 'Froggie', 'price': 0.000107, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'top10 holders 83%', 'info: dev holds 6.0%', '开发者历史大多归零 13/20 (≥60%, n≥3) creator 0x4192a810']}
 2026-12-01 13:56:34,321 V3 {'ts': 1796104585, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x43763504c30c109306dfb2def93e3aa4c8557777', 'sym': 'Froggie', 'price': 0.0001046, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'top10 holders 83%', 'info: dev holds 6.0%', '开发者历史大多归零 13/20 (≥60%, n≥3) creator 0x4192a810']}
@@ -298,3 +283,18 @@
 2026-12-01 15:26:00,790 tick equity=790.76 pnl=-209.24 head=136765891 v3=869.44 conf=991.96 gmgn=1000.0
 2026-12-01 15:26:21,101 V3 {'ts': 1796109970, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x23d3f4eaaa515403c6765bb623f287a8cca28f2b', 'sym': 'BROCCOLI', 'price': 0.002802, 'action': 'skip-dup', 'reasons': ['already holding this token']}
 2026-12-01 15:26:22,158 tick equity=790.76 pnl=-209.24 head=136765937 v3=869.56 conf=991.96 gmgn=1000.0
+2026-12-01 15:26:43,625 tick equity=790.76 pnl=-209.24 head=136765984 v3=869.56 conf=991.96 gmgn=1000.0
+2026-12-01 15:27:04,595 tick equity=790.76 pnl=-209.24 head=136766032 v3=869.68 conf=991.96 gmgn=1000.0
+2026-12-01 15:27:25,619 tick equity=790.76 pnl=-209.24 head=136766078 v3=869.86 conf=991.96 gmgn=1000.0
+2026-12-01 15:27:46,618 tick equity=790.76 pnl=-209.24 head=136766125 v3=869.86 conf=991.96 gmgn=1000.0
+2026-12-01 15:28:07,510 tick equity=790.76 pnl=-209.24 head=136766172 v3=869.82 conf=991.96 gmgn=1000.0
+2026-12-01 15:28:28,444 tick equity=790.76 pnl=-209.24 head=136766218 v3=869.82 conf=991.96 gmgn=1000.0
+2026-12-01 15:28:49,299 tick equity=790.76 pnl=-209.24 head=136766265 v3=869.82 conf=991.96 gmgn=1000.0
+2026-12-01 15:29:10,251 tick equity=790.76 pnl=-209.24 head=136766311 v3=869.82 conf=991.96 gmgn=1000.0
+2026-12-01 15:29:30,655 V3 {'ts': 1796110161, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'SELL', 'token': '0x23d3f4eaaa515403c6765bb623f287a8cca28f2b', 'sym': 'BROCCOLI', 'price': 0.002753, 'action': 'sell', 'proceeds': 9.68, 'pnl': -0.32}
+2026-12-01 15:29:31,093 tick equity=790.76 pnl=-209.24 head=136766358 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 15:29:51,950 tick equity=790.76 pnl=-209.24 head=136766404 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 15:30:12,697 tick equity=790.76 pnl=-209.24 head=136766450 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 15:30:33,512 tick equity=790.76 pnl=-209.24 head=136766496 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 15:30:53,914 tick equity=790.76 pnl=-209.24 head=136766543 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 15:31:14,643 tick equity=790.76 pnl=-209.24 head=136766588 v3=869.39 conf=991.96 gmgn=1000.0
