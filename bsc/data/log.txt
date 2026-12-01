@@ -1,21 +1,3 @@
-2026-12-01 12:37:20,370 tick equity=790.76 pnl=-209.24 head=136743407 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:37:41,103 tick equity=790.76 pnl=-209.24 head=136743454 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:38:01,917 tick equity=790.76 pnl=-209.24 head=136743501 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:38:22,928 tick equity=790.76 pnl=-209.24 head=136743547 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:38:43,668 tick equity=790.76 pnl=-209.24 head=136743593 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:39:04,387 tick equity=790.76 pnl=-209.24 head=136743639 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:39:24,776 V3 {'ts': 1796099956, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x23d3f4eaaa515403c6765bb623f287a8cca28f2b', 'sym': 'BROCCOLI', 'price': 0.002672, 'liq': 237627, 'action': 'skip-cooldown', 'reasons': ['re-entry within 2h of exit']}
-2026-12-01 12:39:25,250 tick equity=790.76 pnl=-209.24 head=136743686 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:39:45,628 V3 {'ts': 1796099966, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x23d3f4eaaa515403c6765bb623f287a8cca28f2b', 'sym': 'BROCCOLI', 'price': 0.002782, 'liq': 242508, 'action': 'skip-cooldown', 'reasons': ['re-entry within 2h of exit']}
-2026-12-01 12:39:45,929 tick equity=790.76 pnl=-209.24 head=136743732 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:40:06,877 tick equity=790.76 pnl=-209.24 head=136743777 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:40:28,051 tick equity=790.76 pnl=-209.24 head=136743824 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:40:48,873 tick equity=790.76 pnl=-209.24 head=136743871 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:41:09,313 tick equity=790.76 pnl=-209.24 head=136743917 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:41:30,292 tick equity=790.76 pnl=-209.24 head=136743963 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:41:50,830 tick equity=790.76 pnl=-209.24 head=136744010 v3=869.71 conf=991.96 gmgn=1000.0
-2026-12-01 12:42:11,087 V3 {'ts': 1796100110, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x23d3f4eaaa515403c6765bb623f287a8cca28f2b', 'sym': 'BROCCOLI', 'price': 0.002726, 'liq': 240100, 'action': 'skip-cooldown', 'reasons': ['re-entry within 2h of exit']}
-2026-12-01 12:42:11,679 tick equity=790.76 pnl=-209.24 head=136744055 v3=869.71 conf=991.96 gmgn=1000.0
 2026-12-01 12:42:32,642 tick equity=790.76 pnl=-209.24 head=136744102 v3=869.71 conf=991.96 gmgn=1000.0
 2026-12-01 12:42:53,046 tick equity=790.76 pnl=-209.24 head=136744148 v3=869.71 conf=991.96 gmgn=1000.0
 2026-12-01 12:43:13,585 tick equity=790.76 pnl=-209.24 head=136744194 v3=869.71 conf=991.96 gmgn=1000.0
@@ -298,3 +280,21 @@
 2026-12-01 14:09:33,423 tick equity=790.76 pnl=-209.24 head=136755698 v3=869.71 conf=991.96 gmgn=1000.0
 2026-12-01 14:09:54,972 tick equity=790.76 pnl=-209.24 head=136755746 v3=869.71 conf=991.96 gmgn=1000.0
 2026-12-01 14:10:16,265 tick equity=790.76 pnl=-209.24 head=136755794 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:10:37,540 tick equity=790.76 pnl=-209.24 head=136755842 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:10:58,523 tick equity=790.76 pnl=-209.24 head=136755889 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:11:18,894 V3-ENTRY KILL WCI6900 0x1d0f2ca8430383fd3382566fb981e361ac4e7777 liq $18,894 < $20,000 v2 floor
+2026-12-01 14:11:18,979 V3 {'ts': 1796105459, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x1d0f2ca8430383fd3382566fb981e361ac4e7777', 'sym': 'WCI6900', 'price': 4.108e-05, 'action': 'skip-liqfloor', 'reasons': ['liq $18,894 < $20,000 v2 floor']}
+2026-12-01 14:11:20,464 tick equity=790.76 pnl=-209.24 head=136755936 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:11:41,622 tick equity=790.76 pnl=-209.24 head=136755984 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:12:02,407 tick equity=790.76 pnl=-209.24 head=136756031 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:12:23,286 tick equity=790.76 pnl=-209.24 head=136756077 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:12:44,432 tick equity=790.76 pnl=-209.24 head=136756124 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:13:05,687 tick equity=790.76 pnl=-209.24 head=136756171 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:13:26,808 tick equity=790.76 pnl=-209.24 head=136756218 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:13:48,128 tick equity=790.76 pnl=-209.24 head=136756265 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:14:09,001 tick equity=790.76 pnl=-209.24 head=136756312 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:14:29,852 tick equity=790.76 pnl=-209.24 head=136756359 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:14:50,182 V3-ENTRY KILL Q币 0x4787d8961665660afb429715e42c01c0bde87777 liq $15,800 < $20,000 v2 floor
+2026-12-01 14:14:50,260 V3 {'ts': 1796105682, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x4787d8961665660afb429715e42c01c0bde87777', 'sym': 'Q币', 'price': 2.893e-05, 'action': 'skip-liqfloor', 'reasons': ['liq $15,800 < $20,000 v2 floor']}
+2026-12-01 14:14:51,076 tick equity=790.76 pnl=-209.24 head=136756404 v3=869.71 conf=991.96 gmgn=1000.0
+2026-12-01 14:15:12,548 tick equity=790.76 pnl=-209.24 head=136756451 v3=869.71 conf=991.96 gmgn=1000.0
