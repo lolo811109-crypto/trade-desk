@@ -1,21 +1,3 @@
-2026-12-01 20:05:41,631 V3-RISK KPR 0xcd766ce039d03d095e3e6f843f0293088fe579de KILL buy_tax unknown; sell_tax unknown; owner can modify balances; has blacklist; LP only 0% locked/burned; info: dev holds 0.0%; info: 开发者历史样本不足 n=0 (<3)
-2026-12-01 20:05:41,632 V3 {'ts': 1796126721, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0xcd766ce039d03d095e3e6f843f0293088fe579de', 'sym': 'KPR', 'price': 0.0004479, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'owner can modify balances', 'has blacklist', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
-2026-12-01 20:05:42,433 tick equity=790.76 pnl=-209.24 head=136803157 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:06:02,867 tick equity=790.76 pnl=-209.24 head=136803211 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:06:23,639 tick equity=790.76 pnl=-209.24 head=136803256 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:06:44,551 tick equity=790.76 pnl=-209.24 head=136803302 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:07:05,654 tick equity=790.76 pnl=-209.24 head=136803349 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:07:26,678 tick equity=790.76 pnl=-209.24 head=136803396 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:07:47,310 tick equity=790.76 pnl=-209.24 head=136803443 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:08:07,841 tick equity=790.76 pnl=-209.24 head=136803488 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:08:28,278 tick equity=790.76 pnl=-209.24 head=136803534 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:08:48,960 tick equity=790.76 pnl=-209.24 head=136803579 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:09:09,709 tick equity=790.76 pnl=-209.24 head=136803625 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:09:30,346 tick equity=790.76 pnl=-209.24 head=136803672 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:09:51,970 tick equity=790.76 pnl=-209.24 head=136803717 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:10:12,421 tick equity=790.76 pnl=-209.24 head=136803765 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:10:33,135 tick equity=790.76 pnl=-209.24 head=136803811 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 20:10:53,923 tick equity=790.76 pnl=-209.24 head=136803857 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 20:11:14,699 tick equity=790.76 pnl=-209.24 head=136803903 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 20:11:35,487 tick equity=790.76 pnl=-209.24 head=136803949 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 20:11:47,756 DEVHIST chunk err 136803845-136803978 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
@@ -298,3 +280,21 @@
 2026-12-01 21:41:20,114 tick equity=790.76 pnl=-209.24 head=136815889 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 21:41:41,495 tick equity=790.76 pnl=-209.24 head=136815935 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 21:41:49,366 DEVHIST chunk err 136815821-136815956 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-01 21:42:02,749 tick equity=790.76 pnl=-209.24 head=136815982 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:42:24,530 tick equity=790.76 pnl=-209.24 head=136816030 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:42:46,112 tick equity=790.76 pnl=-209.24 head=136816078 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:43:07,235 tick equity=790.76 pnl=-209.24 head=136816126 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:43:28,482 tick equity=790.76 pnl=-209.24 head=136816173 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:43:50,198 tick equity=790.76 pnl=-209.24 head=136816220 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:44:12,151 tick equity=790.76 pnl=-209.24 head=136816268 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:44:33,750 tick equity=790.76 pnl=-209.24 head=136816317 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:44:54,118 V3 {'ts': 1796132674, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x5dca35e149721d7fa598fdb6f239f5e3e4227777', 'sym': 'TCC', 'price': 0.001318, 'action': 'skip-7d'}
+2026-12-01 21:44:55,483 tick equity=790.76 pnl=-209.24 head=136816364 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:45:17,148 tick equity=790.76 pnl=-209.24 head=136816412 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:45:37,502 V3 {'ts': 1796132727, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0xb6472745825f13306cbffe56bd1552626f027777', 'sym': '페페', 'price': 0.0002109, 'action': 'skip-7d'}
+2026-12-01 21:45:38,822 tick equity=790.76 pnl=-209.24 head=136816460 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:45:52,063 DEVHIST chunk err 136816360-136816493 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-01 21:46:00,404 tick equity=790.76 pnl=-209.24 head=136816508 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:46:21,799 tick equity=790.76 pnl=-209.24 head=136816556 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:46:42,869 tick equity=790.76 pnl=-209.24 head=136816604 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 21:47:04,846 tick equity=790.76 pnl=-209.24 head=136816651 v3=869.39 conf=991.96 gmgn=1000.0
