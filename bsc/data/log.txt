@@ -1,18 +1,3 @@
-2026-12-01 18:47:27,884 V3 {'ts': 1796122038, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x0667873e07ffec6509525b4e4cd97409e1fe9424', 'sym': 'CAT', 'price': 0.5529, 'action': 'kill-risk', 'reasons': ['owner can modify balances', 'has blacklist', 'top10 holders 98%', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
-2026-12-01 18:47:28,315 tick equity=790.76 pnl=-209.24 head=136792739 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:47:49,035 tick equity=790.76 pnl=-209.24 head=136792785 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:47:53,972 DEVHIST chunk err 136792663-136792798 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-01 18:48:09,474 tick equity=790.76 pnl=-209.24 head=136792831 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:48:30,073 tick equity=790.76 pnl=-209.24 head=136792876 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:48:50,942 tick equity=790.76 pnl=-209.24 head=136792922 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:49:11,629 tick equity=790.76 pnl=-209.24 head=136792969 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:49:32,794 tick equity=790.76 pnl=-209.24 head=136793015 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:49:53,521 tick equity=790.76 pnl=-209.24 head=136793061 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:49:55,949 DEVHIST chunk err 136792935-136793069 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-01 18:50:14,600 tick equity=790.76 pnl=-209.24 head=136793108 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:50:35,273 tick equity=790.76 pnl=-209.24 head=136793154 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:50:56,014 tick equity=790.76 pnl=-209.24 head=136793200 v3=869.39 conf=991.96 gmgn=1000.0
-2026-12-01 18:51:16,886 tick equity=790.76 pnl=-209.24 head=136793246 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 18:51:37,641 tick equity=790.76 pnl=-209.24 head=136793293 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 18:51:58,087 V3-ENTRY KILL LEMX 0x2da91257961b87e69fa13b2e20931d517dc97597 liq $16,021 < $20,000 v2 floor
 2026-12-01 18:51:58,087 V3 {'ts': 1796122315, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x2da91257961b87e69fa13b2e20931d517dc97597', 'sym': 'LEMX', 'price': 0.008211, 'action': 'skip-liqfloor', 'reasons': ['liq $16,021 < $20,000 v2 floor']}
@@ -298,3 +283,18 @@
 2026-12-01 20:25:04,807 tick equity=790.76 pnl=-209.24 head=136805730 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 20:25:25,681 tick equity=790.76 pnl=-209.24 head=136805776 v3=869.39 conf=991.96 gmgn=1000.0
 2026-12-01 20:25:46,263 tick equity=790.76 pnl=-209.24 head=136805822 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:26:07,147 tick equity=790.76 pnl=-209.24 head=136805868 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:26:28,056 tick equity=790.76 pnl=-209.24 head=136805914 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:26:48,649 tick equity=790.76 pnl=-209.24 head=136805961 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:26:58,967 DEVHIST chunk err 136805851-136805985 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-01 20:27:09,403 tick equity=790.76 pnl=-209.24 head=136806006 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:27:30,384 tick equity=790.76 pnl=-209.24 head=136806052 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:27:51,059 tick equity=790.76 pnl=-209.24 head=136806099 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:28:11,686 tick equity=790.76 pnl=-209.24 head=136806145 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:28:32,269 tick equity=790.76 pnl=-209.24 head=136806191 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:28:52,960 tick equity=790.76 pnl=-209.24 head=136806237 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:29:13,516 tick equity=790.76 pnl=-209.24 head=136806283 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:29:34,060 tick equity=790.76 pnl=-209.24 head=136806328 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:29:54,620 tick equity=790.76 pnl=-209.24 head=136806374 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:30:15,262 tick equity=790.76 pnl=-209.24 head=136806419 v3=869.39 conf=991.96 gmgn=1000.0
+2026-12-01 20:30:36,000 tick equity=790.76 pnl=-209.24 head=136806465 v3=869.39 conf=991.96 gmgn=1000.0
