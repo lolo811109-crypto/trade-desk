@@ -3019,5 +3019,72 @@
     "signal": 0.44
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "account": "Poly 信息型钱包 (poly_info.py)",
+  "change": "daily wallet reselect: ['0x64ceab3becc143e1b97a8e16dc270c2297566015', '0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e', '0x684baa57c338c2549aec0aa3f034f695d72a8409', '0xf0318c32136c2db7fec88b84869aee6a1106c80c', '0x23d81ba9371e576015c1e562db09c689f56b0288'] -> ['0x684baa57c338c2549aec0aa3f034f695d72a8409', '0x64ceab3becc143e1b97a8e16dc270c2297566015', '0xdc41c39b95453c943174f369926018f6963bdd7e', '0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e', '0x23d81ba9371e576015c1e562db09c689f56b0288']",
+  "scores": {
+   "0x684baa57c338c2549aec0aa3f034f695d72a8409": {
+    "score": 2.238,
+    "batch": 0.16,
+    "cold": 0.078,
+    "hold": 1.0,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 7942248.64,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.238
+   },
+   "0x64ceab3becc143e1b97a8e16dc270c2297566015": {
+    "score": 2.167,
+    "batch": 0.167,
+    "cold": 0.0,
+    "hold": 1.0,
+    "winrate": 1.0,
+    "closed": 12,
+    "realized_pnl": 821542.72,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.167
+   },
+   "0xdc41c39b95453c943174f369926018f6963bdd7e": {
+    "score": 2.153,
+    "batch": 0.101,
+    "cold": 0.055,
+    "hold": 0.998,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 11125411.6,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.155
+   },
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+    "score": 2.144,
+    "batch": 0.1,
+    "cold": 0.044,
+    "hold": 1.0,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 25575108.84,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.144
+   },
+   "0x23d81ba9371e576015c1e562db09c689f56b0288": {
+    "score": 2.134,
+    "batch": 0.273,
+    "cold": 0.198,
+    "hold": 0.664,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 4430544.65,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.47
+   }
+  }
  }
 ]
