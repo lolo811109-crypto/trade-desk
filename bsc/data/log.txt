@@ -1,18 +1,3 @@
-2026-12-03 02:29:36,275 V3 {'ts': 1796236170, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x10abb582b0cc28d406541638d10c8c162dd8cb8c', 'sym': 'RPack-128', 'price': 112.83, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
-2026-12-03 02:29:37,159 V3-RISK TENCENTB 0x05296f8ede17a56ff900213b5a973f280f94a599 KILL top10 holders 83%; LP only 0% locked/burned; info: dev holds 0.0%; info: 开发者历史样本不足 n=0 (<3)
-2026-12-03 02:29:37,159 V3 {'ts': 1796236170, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x05296f8ede17a56ff900213b5a973f280f94a599', 'sym': 'TENCENTB', 'price': 44.25, 'action': 'kill-risk', 'reasons': ['top10 holders 83%', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
-2026-12-03 02:29:37,385 V3 {'ts': 1796236170, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xe5f1ac04227347fb57542e627c117c1e61b787ea', 'sym': 'MINIMAXB', 'price': 14.42, 'action': 'skip-honeypot_guard', 'reasons': ['honeypot_guard: 0 sells in last 1h']}
-2026-12-03 02:29:38,231 tick equity=790.76 pnl=-209.24 head=137046158 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:29:59,494 tick equity=790.76 pnl=-209.24 head=137046210 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:30:20,284 tick equity=790.76 pnl=-209.24 head=137046257 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:30:41,259 tick equity=790.76 pnl=-209.24 head=137046303 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:31:02,032 tick equity=790.76 pnl=-209.24 head=137046350 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:31:22,553 tick equity=790.76 pnl=-209.24 head=137046396 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:31:43,085 tick equity=790.76 pnl=-209.24 head=137046442 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:32:03,610 tick equity=790.76 pnl=-209.24 head=137046488 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:32:24,135 tick equity=790.76 pnl=-209.24 head=137046533 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:32:44,652 tick equity=790.76 pnl=-209.24 head=137046579 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:33:05,580 tick equity=790.76 pnl=-209.24 head=137046624 v3=865.5 conf=991.22 gmgn=1000.0
 2026-12-03 02:33:26,333 tick equity=790.76 pnl=-209.24 head=137046671 v3=865.5 conf=991.22 gmgn=1000.0
 2026-12-03 02:33:46,731 tick equity=790.76 pnl=-209.24 head=137046717 v3=865.5 conf=991.22 gmgn=1000.0
 2026-12-03 02:34:07,246 tick equity=790.76 pnl=-209.24 head=137046762 v3=865.5 conf=991.22 gmgn=1000.0
@@ -298,3 +283,18 @@
 2026-12-03 04:08:46,234 tick equity=790.76 pnl=-209.24 head=137059379 v3=863.71 conf=991.22 gmgn=1000.0
 2026-12-03 04:09:07,303 tick equity=790.76 pnl=-209.24 head=137059425 v3=863.71 conf=991.22 gmgn=1000.0
 2026-12-03 04:09:27,826 tick equity=790.76 pnl=-209.24 head=137059471 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:09:48,452 tick equity=790.76 pnl=-209.24 head=137059517 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:10:09,110 tick equity=790.76 pnl=-209.24 head=137059563 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:10:29,662 tick equity=790.76 pnl=-209.24 head=137059609 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:10:50,444 tick equity=790.76 pnl=-209.24 head=137059654 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:11:11,028 tick equity=790.76 pnl=-209.24 head=137059701 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:11:31,428 tick equity=790.76 pnl=-209.24 head=137059744 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:11:52,092 tick equity=790.76 pnl=-209.24 head=137059792 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:12:12,661 tick equity=790.76 pnl=-209.24 head=137059838 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:12:33,412 tick equity=790.76 pnl=-209.24 head=137059883 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:12:53,801 tick equity=790.76 pnl=-209.24 head=137059929 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:13:14,206 tick equity=790.76 pnl=-209.24 head=137059975 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:13:34,878 tick equity=790.76 pnl=-209.24 head=137060020 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:13:55,550 tick equity=790.76 pnl=-209.24 head=137060064 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:14:16,186 tick equity=790.76 pnl=-209.24 head=137060112 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:14:36,595 tick equity=790.76 pnl=-209.24 head=137060158 v3=863.71 conf=991.22 gmgn=1000.0
