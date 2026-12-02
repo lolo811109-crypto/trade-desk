@@ -1,18 +1,3 @@
-2026-12-03 02:24:48,090 tick equity=790.76 pnl=-209.24 head=137045520 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:25:08,488 tick equity=790.76 pnl=-209.24 head=137045565 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:25:28,868 tick equity=790.76 pnl=-209.24 head=137045610 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:25:49,682 tick equity=790.76 pnl=-209.24 head=137045656 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:26:10,203 tick equity=790.76 pnl=-209.24 head=137045702 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:26:30,705 tick equity=790.76 pnl=-209.24 head=137045748 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:26:51,096 tick equity=790.76 pnl=-209.24 head=137045793 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:27:11,724 tick equity=790.76 pnl=-209.24 head=137045839 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:27:32,118 tick equity=790.76 pnl=-209.24 head=137045885 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:27:52,705 tick equity=790.76 pnl=-209.24 head=137045930 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:28:13,237 tick equity=790.76 pnl=-209.24 head=137045976 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:28:33,839 tick equity=790.76 pnl=-209.24 head=137046021 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:28:54,512 tick equity=790.76 pnl=-209.24 head=137046067 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:29:14,996 tick equity=790.76 pnl=-209.24 head=137046113 v3=865.5 conf=991.22 gmgn=1000.0
-2026-12-03 02:29:36,275 V3-RISK RPack-128 0x10abb582b0cc28d406541638d10c8c162dd8cb8c KILL LP only 0% locked/burned; info: dev holds 0.0%; info: 开发者历史样本不足 n=0 (<3)
 2026-12-03 02:29:36,275 V3 {'ts': 1796236170, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x10abb582b0cc28d406541638d10c8c162dd8cb8c', 'sym': 'RPack-128', 'price': 112.83, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
 2026-12-03 02:29:37,159 V3-RISK TENCENTB 0x05296f8ede17a56ff900213b5a973f280f94a599 KILL top10 holders 83%; LP only 0% locked/burned; info: dev holds 0.0%; info: 开发者历史样本不足 n=0 (<3)
 2026-12-03 02:29:37,159 V3 {'ts': 1796236170, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x05296f8ede17a56ff900213b5a973f280f94a599', 'sym': 'TENCENTB', 'price': 44.25, 'action': 'kill-risk', 'reasons': ['top10 holders 83%', 'LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=0 (<3)']}
@@ -298,3 +283,18 @@
 2026-12-03 04:03:55,283 tick equity=790.76 pnl=-209.24 head=137058732 v3=863.71 conf=991.22 gmgn=1000.0
 2026-12-03 04:04:16,099 tick equity=790.76 pnl=-209.24 head=137058778 v3=863.71 conf=991.22 gmgn=1000.0
 2026-12-03 04:04:36,983 tick equity=790.76 pnl=-209.24 head=137058824 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:04:57,675 tick equity=790.76 pnl=-209.24 head=137058871 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:05:18,403 tick equity=790.76 pnl=-209.24 head=137058917 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:05:39,414 tick equity=790.76 pnl=-209.24 head=137058963 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:06:00,093 tick equity=790.76 pnl=-209.24 head=137059010 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:06:19,266 DEVHIST chunk err 137058920-137059054 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-03 04:06:21,238 tick equity=790.76 pnl=-209.24 head=137059055 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:06:41,917 tick equity=790.76 pnl=-209.24 head=137059103 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:07:02,548 tick equity=790.76 pnl=-209.24 head=137059148 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:07:23,305 tick equity=790.76 pnl=-209.24 head=137059194 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:07:44,424 tick equity=790.76 pnl=-209.24 head=137059240 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:08:04,806 tick equity=790.76 pnl=-209.24 head=137059287 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:08:25,836 tick equity=790.76 pnl=-209.24 head=137059333 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:08:46,234 tick equity=790.76 pnl=-209.24 head=137059379 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:09:07,303 tick equity=790.76 pnl=-209.24 head=137059425 v3=863.71 conf=991.22 gmgn=1000.0
+2026-12-03 04:09:27,826 tick equity=790.76 pnl=-209.24 head=137059471 v3=863.71 conf=991.22 gmgn=1000.0
