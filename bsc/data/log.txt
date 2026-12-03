@@ -1,18 +1,3 @@
-2026-12-03 22:40:57,861 V3 {'ts': 1796308841, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xdd806e436dda5588bf54061c11590c77ddc87777', 'sym': 'SAFU', 'price': 0.0004318, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史 0x319555… prior=200 dead=6/20 (30%)']}
-2026-12-03 22:40:57,938 V3 {'ts': 1796308852, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xdd806e436dda5588bf54061c11590c77ddc87777', 'sym': 'SAFU', 'price': 0.0004318, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史 0x319555… prior=200 dead=6/20 (30%)']}
-2026-12-03 22:40:58,491 tick equity=790.76 pnl=-209.24 head=137207606 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:41:19,185 tick equity=790.76 pnl=-209.24 head=137207654 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:41:40,868 V3-RISK 慌啥子嘛 0x1501ee216eed4470ae89d0ae6310954c1e617777 KILL LP only 0% locked/burned; info: dev holds 0.0%; 开发者历史大多归零 20/20 (≥60%, n≥3) creator 0x80963dfe
-2026-12-03 22:41:40,868 V3 {'ts': 1796308896, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x1501ee216eed4470ae89d0ae6310954c1e617777', 'sym': '慌啥子嘛', 'price': 9.292e-05, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', '开发者历史大多归零 20/20 (≥60%, n≥3) creator 0x80963dfe']}
-2026-12-03 22:41:40,926 V3 {'ts': 1796308896, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x1501ee216eed4470ae89d0ae6310954c1e617777', 'sym': '慌啥子嘛', 'price': 9.292e-05, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', '开发者历史大多归零 20/20 (≥60%, n≥3) creator 0x80963dfe']}
-2026-12-03 22:41:41,466 tick equity=790.76 pnl=-209.24 head=137207700 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:42:02,397 tick equity=790.76 pnl=-209.24 head=137207749 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:42:23,519 tick equity=790.76 pnl=-209.24 head=137207796 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:42:43,888 V3 {'ts': 1796308948, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xdd806e436dda5588bf54061c11590c77ddc87777', 'sym': 'SAFU', 'price': 0.00042, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史 0x319555… prior=200 dead=6/20 (30%)']}
-2026-12-03 22:42:44,865 tick equity=790.76 pnl=-209.24 head=137207843 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:43:05,899 tick equity=790.76 pnl=-209.24 head=137207890 v3=860.08 conf=991.22 gmgn=1000.0
-2026-12-03 22:43:26,277 V3-ENTRY KILL GCC 0xb98731ded1a63e3e749eb2a42338fa8d908f7777 liq $18,344 < $20,000 v2 floor
-2026-12-03 22:43:26,352 V3 {'ts': 1796308991, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xb98731ded1a63e3e749eb2a42338fa8d908f7777', 'sym': 'GCC', 'price': 3.945e-05, 'action': 'skip-liqfloor', 'reasons': ['liq $18,344 < $20,000 v2 floor']}
 2026-12-03 22:43:27,210 tick equity=790.76 pnl=-209.24 head=137207937 v3=860.08 conf=991.22 gmgn=1000.0
 2026-12-03 22:43:47,954 tick equity=790.76 pnl=-209.24 head=137207984 v3=860.08 conf=991.22 gmgn=1000.0
 2026-12-03 22:44:08,967 tick equity=790.76 pnl=-209.24 head=137208030 v3=860.08 conf=991.22 gmgn=1000.0
@@ -298,3 +283,18 @@
 2026-12-04 00:06:33,793 tick equity=790.76 pnl=-209.24 head=137218262 v3=860.08 conf=991.22 gmgn=1000.0
 2026-12-04 00:06:54,666 tick equity=790.76 pnl=-209.24 head=137218284 v3=860.08 conf=991.22 gmgn=1000.0
 2026-12-04 00:07:15,099 tick equity=790.76 pnl=-209.24 head=137218319 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:07:35,731 tick equity=790.76 pnl=-209.24 head=137218365 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:07:56,758 tick equity=790.76 pnl=-209.24 head=137218410 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:08:17,354 tick equity=790.76 pnl=-209.24 head=137218452 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:08:38,032 tick equity=790.76 pnl=-209.24 head=137218498 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:08:58,851 tick equity=790.76 pnl=-209.24 head=137218544 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:09:19,276 tick equity=790.76 pnl=-209.24 head=137218590 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:09:40,045 tick equity=790.76 pnl=-209.24 head=137218634 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:10:00,612 tick equity=790.76 pnl=-209.24 head=137218680 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:10:21,450 tick equity=790.76 pnl=-209.24 head=137218726 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:10:42,183 tick equity=790.76 pnl=-209.24 head=137218772 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:11:03,102 tick equity=790.76 pnl=-209.24 head=137218818 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:11:23,789 tick equity=790.76 pnl=-209.24 head=137218864 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:11:44,539 tick equity=790.76 pnl=-209.24 head=137218911 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:12:05,293 tick equity=790.76 pnl=-209.24 head=137218957 v3=860.08 conf=991.22 gmgn=1000.0
+2026-12-04 00:12:26,077 tick equity=790.76 pnl=-209.24 head=137219003 v3=860.08 conf=991.22 gmgn=1000.0
