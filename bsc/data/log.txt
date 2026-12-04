@@ -1,20 +1,3 @@
-2026-12-04 23:48:08,394 tick equity=790.76 pnl=-209.24 head=137405698 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:48:16,614 DEVHIST chunk err 137405586-137405721 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-04 23:48:29,418 tick equity=790.76 pnl=-209.24 head=137405747 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:48:51,490 tick equity=790.76 pnl=-209.24 head=137405794 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:49:13,896 tick equity=790.76 pnl=-209.24 head=137405843 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:49:35,925 tick equity=790.76 pnl=-209.24 head=137405893 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:49:57,406 tick equity=790.76 pnl=-209.24 head=137405942 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:50:19,140 tick equity=790.76 pnl=-209.24 head=137405989 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:50:40,640 V3 {'ts': 1796399433, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x7d0443cddfc8e11af105f4fe44dd28c630237777', 'sym': 'DAWG', 'price': 5.628e-06, 'liq': 6744, 'action': 'skip-badwallet', 'reasons': ['v3 record 8 closes wr 0% pnl -5.13']}
-2026-12-04 23:50:41,882 tick equity=790.76 pnl=-209.24 head=137406038 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:51:03,761 tick equity=790.76 pnl=-209.24 head=137406088 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:51:26,685 tick equity=790.76 pnl=-209.24 head=137406137 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:51:47,607 V3 {'ts': 1796399501, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x7d0443cddfc8e11af105f4fe44dd28c630237777', 'sym': 'DAWG', 'price': 7.961e-06, 'liq': 8022, 'action': 'skip-badwallet', 'reasons': ['v3 record 8 closes wr 0% pnl -5.13']}
-2026-12-04 23:51:49,703 tick equity=790.76 pnl=-209.24 head=137406188 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:52:11,690 tick equity=790.76 pnl=-209.24 head=137406239 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-04 23:52:20,351 DEVHIST chunk err 137406128-137406262 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-04 23:52:33,934 tick equity=790.76 pnl=-209.24 head=137406288 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-04 23:52:56,837 tick equity=790.76 pnl=-209.24 head=137406337 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-04 23:53:19,245 tick equity=790.76 pnl=-209.24 head=137406388 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-04 23:53:21,821 DEVHIST chunk err 137406263-137406399 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
@@ -298,3 +281,20 @@
 2026-12-05 01:28:47,529 tick equity=790.76 pnl=-209.24 head=137419111 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 01:29:08,644 tick equity=790.76 pnl=-209.24 head=137419158 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 01:29:30,512 tick equity=790.76 pnl=-209.24 head=137419205 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:29:52,584 tick equity=790.76 pnl=-209.24 head=137419254 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:30:13,714 V3 {'ts': 1796405408, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xd9d6c89905f8ea6fb5e03098a5ab15450e1e7777', 'sym': '咪宝', 'price': 4.406e-06, 'action': 'skip-7d'}
+2026-12-05 01:30:14,842 tick equity=790.76 pnl=-209.24 head=137419302 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:30:35,791 tick equity=790.76 pnl=-209.24 head=137419352 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:30:36,805 DEVHIST chunk err 137419222-137419356 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-05 01:30:37,269 DEVHIST chunk err 137419222-137419356 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-05 01:30:57,202 tick equity=790.76 pnl=-209.24 head=137419399 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:31:19,301 tick equity=790.76 pnl=-209.24 head=137419446 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:31:41,418 tick equity=790.76 pnl=-209.24 head=137419495 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:32:03,420 tick equity=790.76 pnl=-209.24 head=137419544 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:32:25,236 tick equity=790.76 pnl=-209.24 head=137419593 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:32:47,350 tick equity=790.76 pnl=-209.24 head=137419642 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:33:08,727 tick equity=790.76 pnl=-209.24 head=137419691 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:33:30,002 tick equity=790.76 pnl=-209.24 head=137419739 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:33:51,753 tick equity=790.76 pnl=-209.24 head=137419786 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:34:12,713 tick equity=790.76 pnl=-209.24 head=137419834 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 01:34:34,239 tick equity=790.76 pnl=-209.24 head=137419881 v3=857.94 conf=991.22 gmgn=1000.0
