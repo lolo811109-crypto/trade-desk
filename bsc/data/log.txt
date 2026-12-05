@@ -1,20 +1,3 @@
-2026-12-05 10:58:18,855 tick equity=790.76 pnl=-209.24 head=137495025 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 10:58:25,993 DEVHIST chunk err 137494909-137495043 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-05 10:58:39,864 tick equity=790.76 pnl=-209.24 head=137495072 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 10:59:00,896 tick equity=790.76 pnl=-209.24 head=137495118 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 10:59:21,798 tick equity=790.76 pnl=-209.24 head=137495165 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 10:59:42,705 tick equity=790.76 pnl=-209.24 head=137495211 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:00:03,728 tick equity=790.76 pnl=-209.24 head=137495258 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:00:25,562 tick equity=790.76 pnl=-209.24 head=137495304 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:00:46,906 tick equity=790.76 pnl=-209.24 head=137495353 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:01:08,311 tick equity=790.76 pnl=-209.24 head=137495400 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:01:29,801 tick equity=790.76 pnl=-209.24 head=137495448 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:01:51,203 tick equity=790.76 pnl=-209.24 head=137495496 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:02:12,148 tick equity=790.76 pnl=-209.24 head=137495543 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:02:33,905 tick equity=790.76 pnl=-209.24 head=137495590 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:02:55,214 tick equity=790.76 pnl=-209.24 head=137495638 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:03:16,303 tick equity=790.76 pnl=-209.24 head=137495686 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-05 11:03:37,915 tick equity=790.76 pnl=-209.24 head=137495733 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 11:03:59,504 tick equity=790.76 pnl=-209.24 head=137495780 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 11:04:20,900 tick equity=790.76 pnl=-209.24 head=137495829 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 11:04:42,032 tick equity=790.76 pnl=-209.24 head=137495875 v3=857.94 conf=991.22 gmgn=1000.0
@@ -298,3 +281,20 @@
 2026-12-05 12:18:38,424 tick equity=790.76 pnl=-209.24 head=137505728 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 12:18:59,376 tick equity=790.76 pnl=-209.24 head=137505777 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-05 12:19:00,318 V3 filter error 0xdf579d27140000251421f3bb2b4ed43835eb3b6b RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-05 12:19:20,684 tick equity=790.76 pnl=-209.24 head=137505824 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:19:42,409 V3 filter error 0x329ca263df30c3e506c39081403ec95d5942ece8 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-05 12:19:42,602 tick equity=790.76 pnl=-209.24 head=137505871 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:20:03,710 tick equity=790.76 pnl=-209.24 head=137505920 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:20:24,502 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-05 12:20:24,502 V3 filter: 15 wallets failed, retry in 600s
+2026-12-05 12:20:25,059 tick equity=790.76 pnl=-209.24 head=137505967 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:20:45,995 tick equity=790.76 pnl=-209.24 head=137506014 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:21:06,967 tick equity=790.76 pnl=-209.24 head=137506061 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:21:28,495 tick equity=790.76 pnl=-209.24 head=137506107 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:21:49,488 tick equity=790.76 pnl=-209.24 head=137506155 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:22:10,667 tick equity=790.76 pnl=-209.24 head=137506202 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:22:31,705 tick equity=790.76 pnl=-209.24 head=137506249 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:22:53,113 tick equity=790.76 pnl=-209.24 head=137506295 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:23:14,122 tick equity=790.76 pnl=-209.24 head=137506343 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:23:35,623 tick equity=790.76 pnl=-209.24 head=137506390 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-05 12:23:56,920 tick equity=790.76 pnl=-209.24 head=137506438 v3=857.94 conf=991.22 gmgn=1000.0
