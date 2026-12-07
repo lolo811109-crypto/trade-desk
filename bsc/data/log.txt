@@ -1,21 +1,3 @@
-2026-12-07 20:54:52,711 {'ts': 1796648086, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0xf8f2c6dcf74228463b28283a037616b44458ffff', 'tx': '0xbeb3e41c3eca89e3059c44fe8790c1c8e48110282d60777373b14860f46a8011', 'action': 'skip-noprice'}
-2026-12-07 20:54:53,665 tick equity=790.76 pnl=-209.24 head=137958371 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:55:00,134 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-07 20:55:00,134 V3 filter: 15 wallets failed, retry in 600s
-2026-12-07 20:55:15,582 tick equity=790.76 pnl=-209.24 head=137958420 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:55:37,118 tick equity=790.76 pnl=-209.24 head=137958469 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:55:58,530 tick equity=790.76 pnl=-209.24 head=137958517 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:56:19,678 {'ts': 1796648157, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'SELL', 'token': '0xf8f2c6dcf74228463b28283a037616b44458ffff', 'tx': '0x9a3eeaaf8b95eaee19f6eec9e4d3e97802fa37434471c9057e86a3eb7fa7c6dc', 'action': 'skip-noprice'}
-2026-12-07 20:56:20,578 tick equity=790.76 pnl=-209.24 head=137958565 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:56:41,985 tick equity=790.76 pnl=-209.24 head=137958614 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:57:03,053 tick equity=790.76 pnl=-209.24 head=137958661 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:57:24,102 tick equity=790.76 pnl=-209.24 head=137958708 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:57:45,076 tick equity=790.76 pnl=-209.24 head=137958755 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:58:06,083 tick equity=790.76 pnl=-209.24 head=137958801 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:58:27,856 tick equity=790.76 pnl=-209.24 head=137958848 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:58:49,042 {'ts': 1796648313, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0xf8f2c6dcf74228463b28283a037616b44458ffff', 'tx': '0x32d6be705d45a74dc66036ac84b7fff47cc22debe9417c8b7abaa6bbff36bcbe', 'action': 'skip-noprice'}
-2026-12-07 20:58:50,026 tick equity=790.76 pnl=-209.24 head=137958897 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-07 20:59:11,328 {'ts': 1796648338, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'SELL', 'token': '0xf8f2c6dcf74228463b28283a037616b44458ffff', 'tx': '0xc1654deb56d4b0cfa99935fb033d8c504a9d1b946444d40962b335402d8d8708', 'action': 'skip-noprice'}
 2026-12-07 20:59:12,314 tick equity=790.76 pnl=-209.24 head=137958946 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-07 20:59:33,922 {'ts': 1796648352, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x3966c5dfaeeb0ce89077453152c11d6eaf9dffff', 'tx': '0xa602f241e0b8bf6605f8d1c1cedfd1659cd1a493d999d0752760807b05c688e2', 'action': 'skip-noprice'}
 2026-12-07 20:59:34,067 {'ts': 1796648362, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x3966c5dfaeeb0ce89077453152c11d6eaf9dffff', 'tx': '0x1ba71e11c7cda35b83fe42b6a94800d8f3b8f85b1b11d96f450d63ea6f14ade7', 'action': 'skip-noprice'}
@@ -298,3 +280,21 @@
 2026-12-07 22:00:16,439 tick equity=790.76 pnl=-209.24 head=137967083 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-07 22:00:40,083 tick equity=790.76 pnl=-209.24 head=137967132 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-07 22:01:01,357 tick equity=790.76 pnl=-209.24 head=137967185 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:01:23,218 tick equity=790.76 pnl=-209.24 head=137967232 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:01:45,341 tick equity=790.76 pnl=-209.24 head=137967281 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:02:06,675 V3 {'ts': 1796652122, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x274d884deb465da1edc0f9fa6fa01cebeda6ffff', 'sym': '4GACHA', 'price': 0.0001566, 'liq': 37318, 'action': 'skip-badwallet', 'reasons': ['v3 record 8 closes wr 12% pnl -12.31']}
+2026-12-07 22:02:06,676 CONFLUENCE 4GACHA 0x274d884deb465da1edc0f9fa6fa01cebeda6ffff wallets=['0xc5606cde16fb8c39cc68d1d97700883ae951ff56', '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3']
+2026-12-07 22:02:08,102 V2-RISK 4GACHA 0x274d884deb465da1edc0f9fa6fa01cebeda6ffff KILL has blacklist; hidden/reclaimable owner; 开发者历史大多归零 19/20 (≥60%, n≥3) creator 0x06c5b714
+2026-12-07 22:02:08,102 V2 {'ts': 1796652122, 'wallet': 'confluence', 'side': 'BUY', 'token': '0x274d884deb465da1edc0f9fa6fa01cebeda6ffff', 'sym': '4GACHA', 'price': 0.0001566, 'action': 'kill-risk', 'reasons': ['has blacklist', 'hidden/reclaimable owner', '开发者历史大多归零 19/20 (≥60%, n≥3) creator 0x06c5b714']}
+2026-12-07 22:02:09,305 tick equity=790.76 pnl=-209.24 head=137967330 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:02:32,921 tick equity=790.76 pnl=-209.24 head=137967383 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:02:54,848 tick equity=790.76 pnl=-209.24 head=137967436 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:03:16,547 tick equity=790.76 pnl=-209.24 head=137967484 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:03:29,132 DEVHIST chunk err 137967381-137967516 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-07 22:03:38,058 tick equity=790.76 pnl=-209.24 head=137967533 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:03:59,522 tick equity=790.76 pnl=-209.24 head=137967580 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:04:20,644 tick equity=790.76 pnl=-209.24 head=137967628 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:04:43,006 tick equity=790.76 pnl=-209.24 head=137967675 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:05:04,600 tick equity=790.76 pnl=-209.24 head=137967725 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:05:27,189 tick equity=790.76 pnl=-209.24 head=137967773 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-07 22:05:48,687 tick equity=790.76 pnl=-209.24 head=137967823 v3=857.94 conf=991.22 gmgn=1000.0
