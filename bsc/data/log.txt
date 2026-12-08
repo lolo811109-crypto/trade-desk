@@ -1,18 +1,3 @@
-2026-12-08 16:19:30,496 tick equity=790.76 pnl=-209.24 head=138113596 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:19:53,069 tick equity=790.76 pnl=-209.24 head=138113645 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:20:15,710 tick equity=790.76 pnl=-209.24 head=138113695 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:20:38,163 tick equity=790.76 pnl=-209.24 head=138113746 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:21:00,121 tick equity=790.76 pnl=-209.24 head=138113796 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:21:22,535 tick equity=790.76 pnl=-209.24 head=138113844 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:21:44,750 tick equity=790.76 pnl=-209.24 head=138113894 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:22:07,913 tick equity=790.76 pnl=-209.24 head=138113944 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:22:28,835 V3 {'ts': 1796718137, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x435d3b5ae24181a5a0423c7c22ccdb0e66967777', 'sym': 'ALM', 'price': 0.0008442, 'liq': 98937, 'action': 'skip-badwallet', 'reasons': ['v3 record 8 closes wr 12% pnl -12.31']}
-2026-12-08 16:22:28,835 CONFLUENCE ALM 0x435d3b5ae24181a5a0423c7c22ccdb0e66967777 wallets=['0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3']
-2026-12-08 16:22:32,606 V2-RISK ALM 0x435d3b5ae24181a5a0423c7c22ccdb0e66967777 KILL buy_tax unknown; sell_tax unknown; info: 开发者历史 0xb208d1… prior=199 dead=10/20 (50%)
-2026-12-08 16:22:32,606 V2 {'ts': 1796718137, 'wallet': 'confluence', 'side': 'BUY', 'token': '0x435d3b5ae24181a5a0423c7c22ccdb0e66967777', 'sym': 'ALM', 'price': 0.0008442, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'info: 开发者历史 0xb208d1… prior=199 dead=10/20 (50%)']}
-2026-12-08 16:22:34,891 tick equity=790.76 pnl=-209.24 head=138113995 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:22:59,318 tick equity=790.76 pnl=-209.24 head=138114055 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 16:23:20,524 V3 {'ts': 1796718177, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 8.441e-05, 'liq': 24103, 'action': 'skip-badwallet', 'reasons': ['v3 record 8 closes wr 12% pnl -12.31']}
 2026-12-08 16:23:24,825 tick equity=790.76 pnl=-209.24 head=138114109 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-08 16:23:49,191 tick equity=790.76 pnl=-209.24 head=138114166 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-08 16:24:12,422 tick equity=790.76 pnl=-209.24 head=138114220 v3=857.94 conf=991.22 gmgn=1000.0
@@ -298,3 +283,18 @@
 2026-12-08 17:41:30,126 tick equity=790.76 pnl=-209.24 head=138124526 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-08 17:41:52,156 tick equity=790.76 pnl=-209.24 head=138124575 v3=857.94 conf=991.22 gmgn=1000.0
 2026-12-08 17:42:13,983 tick equity=790.76 pnl=-209.24 head=138124623 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:42:35,685 tick equity=790.76 pnl=-209.24 head=138124672 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:42:58,070 tick equity=790.76 pnl=-209.24 head=138124720 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:43:19,977 tick equity=790.76 pnl=-209.24 head=138124770 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:43:44,298 tick equity=790.76 pnl=-209.24 head=138124822 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:44:05,747 tick equity=790.76 pnl=-209.24 head=138124873 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:44:28,630 tick equity=790.76 pnl=-209.24 head=138124920 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:44:51,572 tick equity=790.76 pnl=-209.24 head=138124971 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:45:14,261 tick equity=790.76 pnl=-209.24 head=138125022 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:45:37,289 tick equity=790.76 pnl=-209.24 head=138125073 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:46:00,585 tick equity=790.76 pnl=-209.24 head=138125124 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:46:22,417 tick equity=790.76 pnl=-209.24 head=138125174 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:46:44,682 tick equity=790.76 pnl=-209.24 head=138125223 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:47:04,446 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-08 17:47:06,112 tick equity=790.76 pnl=-209.24 head=138125272 v3=857.94 conf=991.22 gmgn=1000.0
+2026-12-08 17:47:28,454 tick equity=790.76 pnl=-209.24 head=138125320 v3=857.94 conf=991.22 gmgn=1000.0
