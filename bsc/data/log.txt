@@ -1,18 +1,3 @@
-2026-12-08 20:36:16,711 tick equity=790.76 pnl=-209.24 head=138147804 v3=857.94 conf=991.22 gmgn=1000.0
-2026-12-08 20:36:37,573 V3 {'ts': 1796733391, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 6.463e-05, 'action': 'skip-7d'}
-2026-12-08 20:36:37,574 CONFLUENCE ALM 0x779002c410ddd743a59322aa73eee205a1de7777 wallets=['0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3']
-2026-12-08 20:36:38,868 V2-RISK ALM 0x779002c410ddd743a59322aa73eee205a1de7777 PASS info: 开发者历史 0x6365f0… prior=199 dead=5/20 (25%)
-2026-12-08 20:36:38,868 V2 {'ts': 1796733391, 'wallet': 'confluence', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 6.463e-05, 'action': 'buy', 'stake': 10.0}
-2026-12-08 20:36:39,002 V3 {'ts': 1796733391, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 6.463e-05, 'action': 'skip-7d'}
-2026-12-08 20:36:39,075 V3 {'ts': 1796733391, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 6.463e-05, 'action': 'skip-7d'}
-2026-12-08 20:36:40,066 tick equity=790.76 pnl=-209.24 head=138147853 v3=857.94 conf=990.43 gmgn=1000.0
-2026-12-08 20:36:46,612 V3 filter error 0x7dfd45e511a05d012d19264e2adf4acfe7717f1f RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-08 20:37:01,367 V2 {'ts': 1796733407, 'wallet': 'confluence', 'side': 'SELL', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 6.918e-05, 'action': 'sell', 'proceeds': 9.86, 'pnl': -0.14}
-2026-12-08 20:37:04,002 tick equity=790.76 pnl=-209.24 head=138147905 v3=857.94 conf=991.08 gmgn=1000.0
-2026-12-08 20:37:25,375 tick equity=790.76 pnl=-209.24 head=138147958 v3=857.94 conf=991.08 gmgn=1000.0
-2026-12-08 20:37:28,704 V3 filter error 0x07a61c083420b5d95bd3e4738669b9a4fca3c046 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-08 20:37:46,389 V3 {'ts': 1796733458, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 7.18e-05, 'action': 'skip-7d'}
-2026-12-08 20:37:46,456 V3 {'ts': 1796733458, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 7.18e-05, 'action': 'skip-7d'}
 2026-12-08 20:37:46,593 V3 {'ts': 1796733458, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 7.18e-05, 'action': 'skip-7d'}
 2026-12-08 20:37:47,124 tick equity=790.76 pnl=-209.24 head=138148006 v3=857.94 conf=991.08 gmgn=1000.0
 2026-12-08 20:38:07,924 V3 {'ts': 1796733476, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x779002c410ddd743a59322aa73eee205a1de7777', 'sym': 'ALM', 'price': 7.18e-05, 'action': 'skip-7d'}
@@ -298,3 +283,18 @@
 2026-12-08 21:50:02,767 tick equity=790.76 pnl=-209.24 head=138157634 v3=857.94 conf=991.08 gmgn=1000.0
 2026-12-08 21:50:25,479 tick equity=790.76 pnl=-209.24 head=138157687 v3=857.94 conf=991.08 gmgn=1000.0
 2026-12-08 21:50:49,861 tick equity=790.76 pnl=-209.24 head=138157738 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:51:14,400 tick equity=790.76 pnl=-209.24 head=138157792 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:51:39,155 tick equity=790.76 pnl=-209.24 head=138157847 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:52:03,243 tick equity=790.76 pnl=-209.24 head=138157902 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:52:27,070 tick equity=790.76 pnl=-209.24 head=138157955 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:52:51,116 tick equity=790.76 pnl=-209.24 head=138158008 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:53:14,219 tick equity=790.76 pnl=-209.24 head=138158062 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:53:37,565 tick equity=790.76 pnl=-209.24 head=138158113 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:54:00,764 tick equity=790.76 pnl=-209.24 head=138158165 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:54:23,614 tick equity=790.76 pnl=-209.24 head=138158216 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:54:45,632 tick equity=790.76 pnl=-209.24 head=138158267 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:55:05,637 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-08 21:55:08,924 tick equity=790.76 pnl=-209.24 head=138158316 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:55:31,729 tick equity=790.76 pnl=-209.24 head=138158368 v3=857.94 conf=991.08 gmgn=1000.0
+2026-12-08 21:55:47,722 V3 filter error 0xd392fc61934309f168cf7eb7a5c3132c7b46f253 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-08 21:55:55,866 tick equity=790.76 pnl=-209.24 head=138158418 v3=857.94 conf=991.08 gmgn=1000.0
