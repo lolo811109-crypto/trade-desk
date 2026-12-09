@@ -1,19 +1,3 @@
-2026-12-09 22:01:14,094 tick equity=790.76 pnl=-209.24 head=138350956 v3=854.86 conf=991.08 gmgn=1000.0
-2026-12-09 22:01:35,735 V3 {'ts': 1796824872, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 2.247e-05, 'action': 'skip-7d'}
-2026-12-09 22:01:35,897 V3 {'ts': 1796824873, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 2.247e-05, 'action': 'skip-7d'}
-2026-12-09 22:01:36,046 V3 {'ts': 1796824873, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 2.247e-05, 'action': 'skip-7d'}
-2026-12-09 22:01:36,174 V3 {'ts': 1796824874, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 2.247e-05, 'action': 'skip-7d'}
-2026-12-09 22:01:36,267 V3 {'ts': 1796824874, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 2.247e-05, 'action': 'skip-7d'}
-2026-12-09 22:01:36,408 V3 {'ts': 1796824874, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 2.247e-05, 'action': 'skip-7d'}
-2026-12-09 22:01:38,285 tick equity=790.76 pnl=-209.24 head=138351014 v3=854.86 conf=991.08 gmgn=1000.0
-2026-12-09 22:01:45,417 DEVHIST chunk err 138350904-138351038 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-09 22:02:01,976 tick equity=790.76 pnl=-209.24 head=138351067 v3=854.86 conf=991.08 gmgn=1000.0
-2026-12-09 22:02:23,429 tick equity=790.76 pnl=-209.24 head=138351120 v3=854.86 conf=991.08 gmgn=1000.0
-2026-12-09 22:02:45,334 V3 {'ts': 1796824943, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1c677efe58411f5bbdb634beccd52c59d4477777', 'sym': 'HOTDOG', 'price': 1.047e-05, 'action': 'skip-7d'}
-2026-12-09 22:02:45,471 V3 {'ts': 1796824946, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1c677efe58411f5bbdb634beccd52c59d4477777', 'sym': 'HOTDOG', 'price': 1.047e-05, 'action': 'skip-7d'}
-2026-12-09 22:02:45,661 V3 {'ts': 1796824951, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1c677efe58411f5bbdb634beccd52c59d4477777', 'sym': 'HOTDOG', 'price': 1.047e-05, 'action': 'skip-7d'}
-2026-12-09 22:02:45,822 V3 {'ts': 1796824951, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1c677efe58411f5bbdb634beccd52c59d4477777', 'sym': 'HOTDOG', 'price': 1.047e-05, 'action': 'skip-7d'}
-2026-12-09 22:02:45,978 V3 {'ts': 1796824952, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1c677efe58411f5bbdb634beccd52c59d4477777', 'sym': 'HOTDOG', 'price': 1.047e-05, 'action': 'skip-7d'}
 2026-12-09 22:02:46,154 V3 {'ts': 1796824954, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6ca0dcd4434982748bd810dc8e939c6559a37777', 'sym': 'FlapDonate', 'price': 1.95e-05, 'action': 'skip-7d'}
 2026-12-09 22:02:46,726 DEVHIST chunk err 138351039-138351174 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
 2026-12-09 22:02:47,973 tick equity=790.76 pnl=-209.24 head=138351168 v3=854.86 conf=991.08 gmgn=1000.0
@@ -298,3 +282,19 @@
 2026-12-09 23:17:02,317 tick equity=790.76 pnl=-209.24 head=138361065 v3=854.86 conf=991.08 gmgn=1000.0
 2026-12-09 23:17:25,707 tick equity=790.76 pnl=-209.24 head=138361117 v3=854.86 conf=991.08 gmgn=1000.0
 2026-12-09 23:17:48,498 tick equity=790.76 pnl=-209.24 head=138361168 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:18:11,957 tick equity=790.76 pnl=-209.24 head=138361219 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:18:35,837 tick equity=790.76 pnl=-209.24 head=138361271 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:18:58,376 tick equity=790.76 pnl=-209.24 head=138361324 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:19:19,274 V3 {'ts': 1796829557, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x73609ae8510ee0304793bc5d445a667b06ec7777', 'sym': 'worker', 'price': 4.497e-06, 'action': 'skip-7d'}
+2026-12-09 23:19:21,279 tick equity=790.76 pnl=-209.24 head=138361374 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:19:44,133 tick equity=790.76 pnl=-209.24 head=138361425 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:20:06,661 tick equity=790.76 pnl=-209.24 head=138361476 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:20:27,710 V3 {'ts': 1796829608, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x9665f094d862f4d5c221843e019b463d3c607777', 'sym': '牛逼', 'price': 0.0003971, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史 0x9261c6… prior=200 dead=2/20 (10%)']}
+2026-12-09 23:20:29,183 tick equity=790.76 pnl=-209.24 head=138361526 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:20:50,328 V3 {'ts': 1796829630, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x9665f094d862f4d5c221843e019b463d3c607777', 'sym': '牛逼', 'price': 0.0003377, 'action': 'kill-risk', 'reasons': ['LP only 0% locked/burned', 'info: dev holds 0.0%', 'info: 开发者历史 0x9261c6… prior=200 dead=2/20 (10%)']}
+2026-12-09 23:20:52,951 tick equity=790.76 pnl=-209.24 head=138361576 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:21:17,035 tick equity=790.76 pnl=-209.24 head=138361629 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:21:39,984 tick equity=790.76 pnl=-209.24 head=138361683 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:22:03,811 tick equity=790.76 pnl=-209.24 head=138361733 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:22:26,815 tick equity=790.76 pnl=-209.24 head=138361786 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 23:22:48,872 tick equity=790.76 pnl=-209.24 head=138361838 v3=854.86 conf=991.08 gmgn=1000.0
