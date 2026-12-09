@@ -1,20 +1,3 @@
-2026-12-09 18:41:59,724 {'ts': 1796812899, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x9b8c1b8ee1f2544583594ef088927abd69e613185a7f917ad044e9b38cb51089', 'action': 'skip-noprice'}
-2026-12-09 18:41:59,863 {'ts': 1796812899, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x36464d1baf6523547435dab7715d491c2f0f8c542f2cff42400f8028a108a9c6', 'action': 'skip-noprice'}
-2026-12-09 18:42:00,050 {'ts': 1796812901, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x3ed58541cfa078cfb62cf35a347ad95ab0181fd743243dab579703f5146c8be7', 'action': 'skip-noprice'}
-2026-12-09 18:42:00,194 {'ts': 1796812902, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x021ed6ef2932b20ffa93c69112adcae1ca3ae5a6183c786b43dbc42830d6789f', 'action': 'skip-noprice'}
-2026-12-09 18:42:00,348 {'ts': 1796812904, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x83892c5eda88dde556c05f7cf83e33fe02696b90f7b80bd4c37c4a4ae3992115', 'action': 'skip-noprice'}
-2026-12-09 18:42:00,587 {'ts': 1796812905, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'SELL', 'token': '0x8625e6adc61a3335e8f2865c947e1360fffe7777', 'tx': '0x483edf00b9a573c03ae611897f89aaa8ea9cb32ee2698edbc71a54ecf902b099', 'action': 'skip-noprice'}
-2026-12-09 18:42:00,730 {'ts': 1796812907, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0xef064e05e05505b64edfcdfbbbc680577f2b2d67e93029cb72f4d4a55820d6db', 'action': 'skip-noprice'}
-2026-12-09 18:42:00,886 {'ts': 1796812910, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x25db72e28cb588d29d170f8bf2ab170e7a7ebcf753b734e33e2031e1d4190723', 'action': 'skip-noprice'}
-2026-12-09 18:42:01,041 {'ts': 1796812911, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x55fd5a8513b7a4b6e0ab29853053c362c5d50c04b260c243157d0a96504334fd', 'action': 'skip-noprice'}
-2026-12-09 18:42:01,338 {'ts': 1796812911, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x567c116463f5fe2bce0d92ebb8acaebc1cb317b62940195b2b558e0901684013', 'action': 'skip-noprice'}
-2026-12-09 18:42:01,411 {'ts': 1796812911, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x45a564c472a3d53fb8b570f3ebb7bdb1beb670f54d07862c2a6e502a3b46af64', 'action': 'skip-noprice'}
-2026-12-09 18:42:01,614 {'ts': 1796812912, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x1d9a8d26976f3f974f8c8341659dff11802afbc90cde62d17e3cb62ee5249552', 'action': 'skip-noprice'}
-2026-12-09 18:42:07,475 tick equity=790.76 pnl=-209.24 head=138324415 v3=854.86 conf=991.08 gmgn=1000.0
-2026-12-09 18:42:08,568 V3 filter error 0x07a61c083420b5d95bd3e4738669b9a4fca3c046 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-09 18:42:29,285 {'ts': 1796812921, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x14a17eb36c0aa49fa0aed2f6e4057a8b66f07777', 'tx': '0x91178ffb4a8974c5f72d2867f773eb057901b83108fcd3d68032247385a8ab34', 'action': 'skip-noprice'}
-2026-12-09 18:42:33,015 tick equity=790.76 pnl=-209.24 head=138324483 v3=854.86 conf=991.08 gmgn=1000.0
-2026-12-09 18:42:50,661 V3 filter error 0xc5606cde16fb8c39cc68d1d97700883ae951ff56 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
 2026-12-09 18:42:57,902 tick equity=790.76 pnl=-209.24 head=138324540 v3=854.86 conf=991.08 gmgn=1000.0
 2026-12-09 18:43:21,025 tick equity=790.76 pnl=-209.24 head=138324595 v3=854.86 conf=991.08 gmgn=1000.0
 2026-12-09 18:43:32,752 V3 filter error 0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
@@ -298,3 +281,20 @@
 2026-12-09 19:49:32,471 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
 2026-12-09 19:49:32,471 V3 filter: 15 wallets failed, retry in 600s
 2026-12-09 19:49:44,173 tick equity=790.76 pnl=-209.24 head=138333444 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:50:06,256 tick equity=790.76 pnl=-209.24 head=138333496 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:50:28,828 tick equity=790.76 pnl=-209.24 head=138333545 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:50:50,484 {'ts': 1796817030, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x06505a101c7b966a581a738da1910f1e720c7777', 'tx': '0xef62e97982aeca46ced79832391631fea8ca3f9b9813088b62fa65570cc2ec2b', 'action': 'skip-noprice'}
+2026-12-09 19:50:50,679 {'ts': 1796817033, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'SELL', 'token': '0x06505a101c7b966a581a738da1910f1e720c7777', 'tx': '0x0d9bd28b71a425025f5f456b063db74feea842bf872af44871d66271d2d755b1', 'action': 'skip-noprice'}
+2026-12-09 19:50:50,826 {'ts': 1796817036, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x06505a101c7b966a581a738da1910f1e720c7777', 'tx': '0xa5011870a069efabed843da8fd2a6955c4f6e5299a9f5fadb37f72d27bd6a84f', 'action': 'skip-noprice'}
+2026-12-09 19:50:51,020 {'ts': 1796817038, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'SELL', 'token': '0x06505a101c7b966a581a738da1910f1e720c7777', 'tx': '0x2344149f991406aacb1fd49762ca58192d3eab1b387b628e2572192ca566f890', 'action': 'skip-noprice'}
+2026-12-09 19:50:51,830 tick equity=790.76 pnl=-209.24 head=138333595 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:51:14,844 tick equity=790.76 pnl=-209.24 head=138333646 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:51:37,362 tick equity=790.76 pnl=-209.24 head=138333697 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:52:00,101 tick equity=790.76 pnl=-209.24 head=138333747 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:52:22,707 tick equity=790.76 pnl=-209.24 head=138333798 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:52:45,052 tick equity=790.76 pnl=-209.24 head=138333848 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:53:07,481 tick equity=790.76 pnl=-209.24 head=138333898 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:53:29,396 tick equity=790.76 pnl=-209.24 head=138333948 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:53:51,616 tick equity=790.76 pnl=-209.24 head=138333996 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:54:13,826 tick equity=790.76 pnl=-209.24 head=138334046 v3=854.86 conf=991.08 gmgn=1000.0
+2026-12-09 19:54:35,596 tick equity=790.76 pnl=-209.24 head=138334095 v3=854.86 conf=991.08 gmgn=1000.0
