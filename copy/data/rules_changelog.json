@@ -3409,5 +3409,72 @@
     "signal": 0.434
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "account": "Poly 信息型钱包 (poly_info.py)",
+  "change": "daily wallet reselect: ['0xf0318c32136c2db7fec88b84869aee6a1106c80c', '0xdc41c39b95453c943174f369926018f6963bdd7e', '0x64ceab3becc143e1b97a8e16dc270c2297566015', '0x23d81ba9371e576015c1e562db09c689f56b0288'] -> ['0xf0318c32136c2db7fec88b84869aee6a1106c80c', '0x64ceab3becc143e1b97a8e16dc270c2297566015', '0xdc41c39b95453c943174f369926018f6963bdd7e', '0x23d81ba9371e576015c1e562db09c689f56b0288', '0x8c0b024c17831a0dde038547b7e791ae6a0d7aa5']",
+  "scores": {
+   "0xf0318c32136c2db7fec88b84869aee6a1106c80c": {
+    "score": 2.184,
+    "batch": 0.08,
+    "cold": 0.112,
+    "hold": 0.992,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 75100673.0,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.192
+   },
+   "0x64ceab3becc143e1b97a8e16dc270c2297566015": {
+    "score": 2.167,
+    "batch": 0.167,
+    "cold": 0.0,
+    "hold": 1.0,
+    "winrate": 1.0,
+    "closed": 12,
+    "realized_pnl": 821542.72,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.167
+   },
+   "0xdc41c39b95453c943174f369926018f6963bdd7e": {
+    "score": 2.097,
+    "batch": 0.033,
+    "cold": 0.064,
+    "hold": 1.0,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 11211650.24,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.097
+   },
+   "0x23d81ba9371e576015c1e562db09c689f56b0288": {
+    "score": 2.094,
+    "batch": 0.265,
+    "cold": 0.169,
+    "hold": 0.66,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 4430544.65,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.434
+   },
+   "0x8c0b024c17831a0dde038547b7e791ae6a0d7aa5": {
+    "score": 1.897,
+    "batch": 0.0,
+    "cold": 0.145,
+    "hold": 0.752,
+    "winrate": 1.0,
+    "closed": 200,
+    "realized_pnl": 4508351.8,
+    "n_trades": 500,
+    "eligible": true,
+    "signal": 0.145
+   }
+  }
  }
 ]
