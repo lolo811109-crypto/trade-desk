@@ -1,22 +1,3 @@
-2026-12-10 20:00:09,009 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-10 20:00:09,009 V3 filter: 15 wallets failed, retry in 600s
-2026-12-10 20:00:23,528 tick equity=790.76 pnl=-209.24 head=138526751 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:00:48,925 tick equity=790.76 pnl=-209.24 head=138526810 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:01:10,812 V3 {'ts': 1796904048, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x924e4d0e36dda7d78b12343efe34c8bf09f07777', 'sym': 'GIVE', 'price': 6.949e-06, 'action': 'skip-7d'}
-2026-12-10 20:01:10,969 V3 {'ts': 1796904052, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x924e4d0e36dda7d78b12343efe34c8bf09f07777', 'sym': 'GIVE', 'price': 6.949e-06, 'action': 'skip-7d'}
-2026-12-10 20:01:11,131 V3 {'ts': 1796904063, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x924e4d0e36dda7d78b12343efe34c8bf09f07777', 'sym': 'GIVE', 'price': 6.949e-06, 'action': 'skip-7d'}
-2026-12-10 20:01:11,489 V3 {'ts': 1796904068, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x924e4d0e36dda7d78b12343efe34c8bf09f07777', 'sym': 'GIVE', 'price': 6.949e-06, 'action': 'skip-7d'}
-2026-12-10 20:01:16,492 tick equity=790.76 pnl=-209.24 head=138526866 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:01:44,574 tick equity=790.76 pnl=-209.24 head=138526927 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:02:12,877 tick equity=790.76 pnl=-209.24 head=138526990 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:02:38,685 tick equity=790.76 pnl=-209.24 head=138527053 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:03:06,670 tick equity=790.76 pnl=-209.24 head=138527110 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:03:34,222 tick equity=790.76 pnl=-209.24 head=138527172 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:04:01,828 tick equity=790.76 pnl=-209.24 head=138527233 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:04:26,162 tick equity=790.76 pnl=-209.24 head=138527295 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:04:53,200 tick equity=790.76 pnl=-209.24 head=138527349 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:05:19,041 tick equity=790.76 pnl=-209.24 head=138527409 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 20:05:43,017 tick equity=790.76 pnl=-209.24 head=138527466 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 20:06:08,426 tick equity=790.76 pnl=-209.24 head=138527520 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 20:06:33,196 tick equity=790.76 pnl=-209.24 head=138527576 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 20:06:59,138 tick equity=790.76 pnl=-209.24 head=138527631 v3=853.39 conf=989.67 gmgn=1000.0
@@ -298,3 +279,22 @@
 2026-12-10 21:11:12,541 tick equity=790.76 pnl=-209.24 head=138536196 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 21:11:35,608 tick equity=790.76 pnl=-209.24 head=138536250 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 21:11:57,703 tick equity=790.76 pnl=-209.24 head=138536301 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:12:21,415 tick equity=790.76 pnl=-209.24 head=138536351 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:12:42,523 V3 {'ts': 1796908344, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0xf9a9b566fa9fa97b8328f5f594c375e13ae17777', 'sym': 'Alita', 'price': 0.000346, 'action': 'kill-risk', 'reasons': ['top10 holders 68%', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=2 (<3)']}
+2026-12-10 21:12:45,503 tick equity=790.76 pnl=-209.24 head=138536403 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:13:08,565 tick equity=790.76 pnl=-209.24 head=138536457 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:13:31,323 tick equity=790.76 pnl=-209.24 head=138536508 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:13:50,657 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-10 21:13:54,224 tick equity=790.76 pnl=-209.24 head=138536559 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:14:16,293 tick equity=790.76 pnl=-209.24 head=138536610 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:14:32,828 V3 filter error 0xd392fc61934309f168cf7eb7a5c3132c7b46f253 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-10 21:14:38,731 tick equity=790.76 pnl=-209.24 head=138536659 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:15:01,081 tick equity=790.76 pnl=-209.24 head=138536709 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:15:14,954 V3 filter error 0xa03fa805f34b9eebeae0d0adaeda4113246b8f12 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-10 21:15:23,566 tick equity=790.76 pnl=-209.24 head=138536757 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:15:45,657 tick equity=790.76 pnl=-209.24 head=138536807 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:15:57,084 V3 filter error 0x9bee11202478166584fc2cd2735a302ed995bd26 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-10 21:16:09,022 tick equity=790.76 pnl=-209.24 head=138536856 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:16:31,405 tick equity=790.76 pnl=-209.24 head=138536908 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:16:39,210 V3 filter error 0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-10 21:16:53,272 tick equity=790.76 pnl=-209.24 head=138536957 v3=853.39 conf=989.67 gmgn=1000.0
