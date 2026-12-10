@@ -1,17 +1,3 @@
-2026-12-10 19:56:42,073 V3-RISK 狗哥 0xa972b54d70dd704727087801cfe95b7ebeb07777 KILL info: dev holds 0.0%; 开发者历史大多归零 6/9 (≥60%, n≥3) creator 0xfdcad9c7
-2026-12-10 19:56:42,074 V3 {'ts': 1796903785, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0xa972b54d70dd704727087801cfe95b7ebeb07777', 'sym': '狗哥', 'price': 0.000135, 'action': 'kill-risk', 'reasons': ['info: dev holds 0.0%', '开发者历史大多归零 6/9 (≥60%, n≥3) creator 0xfdcad9c7']}
-2026-12-10 19:56:47,591 tick equity=790.76 pnl=-209.24 head=138526266 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:57:14,737 tick equity=790.76 pnl=-209.24 head=138526331 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:57:20,471 V3 filter error 0xe950337f36e45c316c53c69a5f285487b54f0bad RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-10 19:57:41,499 tick equity=790.76 pnl=-209.24 head=138526392 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:58:02,607 V3 filter error 0xc9ac2d47615508a16e46a3459eb4f564ad906a32 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-10 19:58:07,246 tick equity=790.76 pnl=-209.24 head=138526451 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:58:36,482 tick equity=790.76 pnl=-209.24 head=138526508 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:58:44,741 V3 filter error 0xdf579d27140000251421f3bb2b4ed43835eb3b6b RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-10 19:59:04,748 tick equity=790.76 pnl=-209.24 head=138526573 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:59:26,874 V3 filter error 0x329ca263df30c3e506c39081403ec95d5942ece8 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-10 19:59:30,411 tick equity=790.76 pnl=-209.24 head=138526635 v3=853.39 conf=989.67 gmgn=1000.0
-2026-12-10 19:59:57,107 tick equity=790.76 pnl=-209.24 head=138526692 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 20:00:09,009 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
 2026-12-10 20:00:09,009 V3 filter: 15 wallets failed, retry in 600s
 2026-12-10 20:00:23,528 tick equity=790.76 pnl=-209.24 head=138526751 v3=853.39 conf=989.67 gmgn=1000.0
@@ -298,3 +284,17 @@
 2026-12-10 21:06:31,026 tick equity=790.76 pnl=-209.24 head=138535574 v3=853.39 conf=989.67 gmgn=1000.0
 2026-12-10 21:06:52,224 V3 {'ts': 1796907998, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0xf9a9b566fa9fa97b8328f5f594c375e13ae17777', 'sym': 'Alita', 'price': 0.0003384, 'action': 'kill-risk', 'reasons': ['top10 holders 68%', 'info: dev holds 0.0%', 'info: 开发者历史样本不足 n=2 (<3)']}
 2026-12-10 21:06:55,122 tick equity=790.76 pnl=-209.24 head=138535626 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:07:19,079 tick equity=790.76 pnl=-209.24 head=138535679 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:07:42,118 tick equity=790.76 pnl=-209.24 head=138535732 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:08:03,770 tick equity=790.76 pnl=-209.24 head=138535783 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:08:26,672 tick equity=790.76 pnl=-209.24 head=138535831 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:08:52,179 tick equity=790.76 pnl=-209.24 head=138535882 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:09:15,429 tick equity=790.76 pnl=-209.24 head=138535938 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:09:39,204 tick equity=790.76 pnl=-209.24 head=138535990 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:10:02,549 tick equity=790.76 pnl=-209.24 head=138536043 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:10:25,200 tick equity=790.76 pnl=-209.24 head=138536095 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:10:48,316 tick equity=790.76 pnl=-209.24 head=138536145 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:11:09,180 V3 {'ts': 1796908253, 'wallet': '0xa03fa805f34b9eebeae0d0adaeda4113246b8f12', 'side': 'BUY', 'token': '0xb82535e74b03ffe4910efea1c759b6bbbf0a7777', 'sym': 'Jacket', 'price': 0.0004571, 'action': 'skip-7d'}
+2026-12-10 21:11:12,541 tick equity=790.76 pnl=-209.24 head=138536196 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:11:35,608 tick equity=790.76 pnl=-209.24 head=138536250 v3=853.39 conf=989.67 gmgn=1000.0
+2026-12-10 21:11:57,703 tick equity=790.76 pnl=-209.24 head=138536301 v3=853.39 conf=989.67 gmgn=1000.0
