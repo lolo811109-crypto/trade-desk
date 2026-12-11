@@ -1,16 +1,3 @@
-2026-12-11 16:31:43,182 tick equity=790.76 pnl=-209.24 head=138690767 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:32:05,620 tick equity=790.76 pnl=-209.24 head=138690820 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:32:27,182 tick equity=790.76 pnl=-209.24 head=138690870 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:32:48,250 V3 {'ts': 1796977961, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0xe1c9d709a5033e5d60e3c068cee5d07b150a7777', 'sym': '团结', 'price': 0.0003821, 'action': 'skip-7d'}
-2026-12-11 16:32:48,250 CONFLUENCE 团结 0xe1c9d709a5033e5d60e3c068cee5d07b150a7777 wallets=['0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3']
-2026-12-11 16:32:52,561 V2-RISK 团结 0xe1c9d709a5033e5d60e3c068cee5d07b150a7777 KILL buy_tax unknown; sell_tax unknown; info: 开发者历史 0xa5fdaf… prior=200 dead=9/20 (45%)
-2026-12-11 16:32:52,561 V2 {'ts': 1796977961, 'wallet': 'confluence', 'side': 'BUY', 'token': '0xe1c9d709a5033e5d60e3c068cee5d07b150a7777', 'sym': '团结', 'price': 0.0003821, 'action': 'kill-risk', 'reasons': ['buy_tax unknown', 'sell_tax unknown', 'info: 开发者历史 0xa5fdaf… prior=200 dead=9/20 (45%)']}
-2026-12-11 16:32:54,071 tick equity=790.76 pnl=-209.24 head=138690918 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:33:16,988 tick equity=790.76 pnl=-209.24 head=138690978 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:33:36,579 DEVHIST chunk err 138690893-138691027 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-11 16:33:39,262 tick equity=790.76 pnl=-209.24 head=138691028 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:34:03,407 tick equity=790.76 pnl=-209.24 head=138691078 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 16:34:25,929 tick equity=790.76 pnl=-209.24 head=138691132 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 16:34:45,513 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
 2026-12-11 16:34:48,533 tick equity=790.76 pnl=-209.24 head=138691182 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 16:35:12,167 tick equity=790.76 pnl=-209.24 head=138691233 v3=848.62 conf=989.67 gmgn=1000.0
@@ -298,3 +285,16 @@
 2026-12-11 17:48:51,985 tick equity=790.76 pnl=-209.24 head=138701054 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 17:49:14,207 tick equity=790.76 pnl=-209.24 head=138701102 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 17:49:35,675 tick equity=790.76 pnl=-209.24 head=138701151 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:49:57,099 tick equity=790.76 pnl=-209.24 head=138701199 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:50:18,885 tick equity=790.76 pnl=-209.24 head=138701246 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:50:40,029 tick equity=790.76 pnl=-209.24 head=138701295 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:51:01,811 tick equity=790.76 pnl=-209.24 head=138701342 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:51:23,355 tick equity=790.76 pnl=-209.24 head=138701390 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:51:45,749 tick equity=790.76 pnl=-209.24 head=138701438 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:52:07,823 tick equity=790.76 pnl=-209.24 head=138701488 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:52:32,574 tick equity=790.76 pnl=-209.24 head=138701537 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:52:55,695 tick equity=790.76 pnl=-209.24 head=138701592 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:53:19,174 tick equity=790.76 pnl=-209.24 head=138701643 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:53:42,672 tick equity=790.76 pnl=-209.24 head=138701695 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:54:07,153 tick equity=790.76 pnl=-209.24 head=138701748 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 17:54:31,682 tick equity=790.76 pnl=-209.24 head=138701802 v3=848.62 conf=989.67 gmgn=1000.0
