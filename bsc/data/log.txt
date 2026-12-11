@@ -1,19 +1,3 @@
-2026-12-11 15:02:43,379 tick equity=790.76 pnl=-209.24 head=138678933 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:03:07,641 tick equity=790.76 pnl=-209.24 head=138678983 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:03:30,335 tick equity=790.76 pnl=-209.24 head=138679037 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:03:53,952 tick equity=790.76 pnl=-209.24 head=138679087 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:04:15,919 tick equity=790.76 pnl=-209.24 head=138679140 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:04:39,425 tick equity=790.76 pnl=-209.24 head=138679189 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:05:02,044 tick equity=790.76 pnl=-209.24 head=138679241 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:05:24,397 tick equity=790.76 pnl=-209.24 head=138679291 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:05:46,511 tick equity=790.76 pnl=-209.24 head=138679341 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:06:11,323 tick equity=790.76 pnl=-209.24 head=138679390 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:06:34,876 tick equity=790.76 pnl=-209.24 head=138679445 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:06:57,089 tick equity=790.76 pnl=-209.24 head=138679471 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:07:20,661 tick equity=790.76 pnl=-209.24 head=138679521 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:07:42,241 V3 {'ts': 1796972839, 'wallet': '0xee1004f6dd86674b9d0bc7ceab0d91d791989fe3', 'side': 'BUY', 'token': '0x84d29ebf1ee69fc79031cb308f11d3fd3be4ffff', 'sym': 'FROG', 'price': 3.92e-05, 'liq': 0, 'action': 'skip-badwallet', 'reasons': ['v3 record 8 closes wr 12% pnl -9.35']}
-2026-12-11 15:07:45,365 tick equity=790.76 pnl=-209.24 head=138679573 v3=848.62 conf=989.67 gmgn=1000.0
-2026-12-11 15:08:09,004 tick equity=790.76 pnl=-209.24 head=138679628 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 15:08:32,251 tick equity=790.76 pnl=-209.24 head=138679680 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 15:08:54,626 tick equity=790.76 pnl=-209.24 head=138679732 v3=848.62 conf=989.67 gmgn=1000.0
 2026-12-11 15:09:18,280 tick equity=790.76 pnl=-209.24 head=138679782 v3=848.62 conf=989.67 gmgn=1000.0
@@ -298,3 +282,19 @@
 2026-12-11 16:23:21,562 V3-ENTRY KILL GXB 0x0af9a0016769951e7a6b9a88358748b1f34f277b liq $13,148 < $20,000 v2 floor
 2026-12-11 16:23:21,563 V3 {'ts': 1796977382, 'wallet': '0x5bc3a88609a2da58f687b1ce8a4410ab07bddb23', 'side': 'BUY', 'token': '0x0af9a0016769951e7a6b9a88358748b1f34f277b', 'sym': 'GXB', 'price': 0.0003645, 'action': 'skip-liqfloor', 'reasons': ['liq $13,148 < $20,000 v2 floor']}
 2026-12-11 16:23:25,444 tick equity=790.76 pnl=-209.24 head=138689659 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:23:48,070 tick equity=790.76 pnl=-209.24 head=138689714 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:23:49,782 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-11 16:23:49,782 V3 filter: 15 wallets failed, retry in 600s
+2026-12-11 16:24:10,397 tick equity=790.76 pnl=-209.24 head=138689765 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:24:32,911 tick equity=790.76 pnl=-209.24 head=138689814 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:24:55,244 tick equity=790.76 pnl=-209.24 head=138689864 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:25:16,996 tick equity=790.76 pnl=-209.24 head=138689914 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:25:30,233 DEVHIST chunk err 138689813-138689947 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
+2026-12-11 16:25:39,266 tick equity=790.76 pnl=-209.24 head=138689962 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:26:02,318 tick equity=790.76 pnl=-209.24 head=138690012 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:26:25,803 tick equity=790.76 pnl=-209.24 head=138690063 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:26:47,673 tick equity=790.76 pnl=-209.24 head=138690115 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:27:10,402 tick equity=790.76 pnl=-209.24 head=138690164 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:27:32,827 tick equity=790.76 pnl=-209.24 head=138690214 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:27:55,350 tick equity=790.76 pnl=-209.24 head=138690264 v3=848.62 conf=989.67 gmgn=1000.0
+2026-12-11 16:28:17,688 tick equity=790.76 pnl=-209.24 head=138690314 v3=848.62 conf=989.67 gmgn=1000.0
