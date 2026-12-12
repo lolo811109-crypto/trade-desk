@@ -1,17 +1,3 @@
-2026-12-12 20:08:31,980 tick equity=790.76 pnl=-209.24 head=138911462 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:08:54,457 tick equity=790.76 pnl=-209.24 head=138911511 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:09:17,014 tick equity=790.76 pnl=-209.24 head=138911562 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:09:38,586 tick equity=790.76 pnl=-209.24 head=138911612 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:10:01,508 tick equity=790.76 pnl=-209.24 head=138911660 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:10:23,550 tick equity=790.76 pnl=-209.24 head=138911711 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:10:45,700 tick equity=790.76 pnl=-209.24 head=138911759 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:10:49,761 DEVHIST chunk err 138911639-138911772 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-12 20:11:07,638 tick equity=790.76 pnl=-209.24 head=138911808 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:11:30,091 tick equity=790.76 pnl=-209.24 head=138911856 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:11:51,018 DEVHIST chunk err 138911773-138911908 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
-2026-12-12 20:11:52,830 tick equity=790.76 pnl=-209.24 head=138911906 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:12:14,975 tick equity=790.76 pnl=-209.24 head=138911957 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 20:12:37,998 tick equity=790.76 pnl=-209.24 head=138912006 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-12 20:13:00,905 tick equity=790.76 pnl=-209.24 head=138912057 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-12 20:13:22,865 tick equity=790.76 pnl=-209.24 head=138912108 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-12 20:13:43,002 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
@@ -298,3 +284,17 @@
 2026-12-12 21:26:59,522 tick equity=790.76 pnl=-209.24 head=138921913 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-12 21:27:00,671 DEVHIST chunk err 138921785-138921920 rpc eth_getLogs {'code': -32005, 'message': 'limit exceeded'}
 2026-12-12 21:27:22,203 tick equity=790.76 pnl=-209.24 head=138921963 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:27:43,142 V3 {'ts': 1797082043, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x0e6ddc488ec8f739dc32291e7cdd8fe511227777', 'sym': 'miao', 'price': 8.554e-05, 'action': 'skip-7d'}
+2026-12-12 21:27:43,223 V3 {'ts': 1797082043, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x0e6ddc488ec8f739dc32291e7cdd8fe511227777', 'sym': 'miao', 'price': 8.554e-05, 'action': 'skip-7d'}
+2026-12-12 21:27:46,005 tick equity=790.76 pnl=-209.24 head=138922013 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:28:09,293 tick equity=790.76 pnl=-209.24 head=138922066 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:28:33,089 tick equity=790.76 pnl=-209.24 head=138922118 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:28:56,156 tick equity=790.76 pnl=-209.24 head=138922170 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:29:19,089 tick equity=790.76 pnl=-209.24 head=138922222 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:29:42,569 tick equity=790.76 pnl=-209.24 head=138922273 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:30:08,522 tick equity=790.76 pnl=-209.24 head=138922325 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:30:33,536 tick equity=790.76 pnl=-209.24 head=138922383 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:31:01,257 tick equity=790.76 pnl=-209.24 head=138922438 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:31:25,723 tick equity=790.76 pnl=-209.24 head=138922498 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:31:50,640 tick equity=790.76 pnl=-209.24 head=138922553 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-12 21:32:17,088 tick equity=790.76 pnl=-209.24 head=138922608 v3=846.6 conf=990.82 gmgn=1000.0
