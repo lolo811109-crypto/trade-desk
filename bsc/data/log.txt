@@ -1,21 +1,3 @@
-2026-12-12 23:58:37,040 tick equity=790.76 pnl=-209.24 head=138942112 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 23:58:59,564 tick equity=790.76 pnl=-209.24 head=138942164 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 23:59:21,188 tick equity=790.76 pnl=-209.24 head=138942214 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-12 23:59:44,384 tick equity=790.76 pnl=-209.24 head=138942262 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:00:06,707 tick equity=790.76 pnl=-209.24 head=138942314 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:00:29,759 tick equity=790.76 pnl=-209.24 head=138942364 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:00:52,740 tick equity=790.76 pnl=-209.24 head=138942415 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:01:11,796 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-13 00:01:14,322 V3 {'ts': 1797091250, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0xc5b7d31d87ac3ee7d7cd92eb57757320e48a0eec', 'sym': 'L1', 'price': 2.391e-05, 'action': 'skip-7d'}
-2026-12-13 00:01:14,481 V3 {'ts': 1797091259, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0xc5b7d31d87ac3ee7d7cd92eb57757320e48a0eec', 'sym': 'L1', 'price': 2.391e-05, 'action': 'skip-7d'}
-2026-12-13 00:01:15,930 tick equity=790.76 pnl=-209.24 head=138942466 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:01:38,752 tick equity=790.76 pnl=-209.24 head=138942517 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:01:53,924 V3 filter error 0xd392fc61934309f168cf7eb7a5c3132c7b46f253 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-13 00:02:00,477 tick equity=790.76 pnl=-209.24 head=138942568 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:02:22,188 tick equity=790.76 pnl=-209.24 head=138942616 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:02:36,055 V3 filter error 0xa03fa805f34b9eebeae0d0adaeda4113246b8f12 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-13 00:02:43,437 tick equity=790.76 pnl=-209.24 head=138942664 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 00:03:05,246 {'ts': 1797091375, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6f79d4cfe40a20a4b5d8c564eac8387ca800b04a', 'tx': '0x77faf8ec110e7a5a221e3a917c9f5bf61bc11c674efa70370cc19da0611d52d8', 'action': 'skip-noprice'}
 2026-12-13 00:03:05,336 {'ts': 1797091375, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6f79d4cfe40a20a4b5d8c564eac8387ca800b04a', 'tx': '0x78c3f4c0eec3affc0fb68b1a0b3a2d03c1681f9dedefdcbfe50b0a896aa548d7', 'action': 'skip-noprice'}
 2026-12-13 00:03:05,497 {'ts': 1797091376, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x6f79d4cfe40a20a4b5d8c564eac8387ca800b04a', 'tx': '0x37b71522944d1c0e6214e9c74296131c84e5eca3a23fadbecb241e0dac1fc044', 'action': 'skip-noprice'}
 2026-12-13 00:03:06,924 tick equity=790.76 pnl=-209.24 head=138942712 v3=846.6 conf=990.82 gmgn=1000.0
@@ -298,3 +280,21 @@
 2026-12-13 01:19:48,399 tick equity=790.76 pnl=-209.24 head=138952935 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-13 01:20:10,708 tick equity=790.76 pnl=-209.24 head=138952984 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-13 01:20:32,452 tick equity=790.76 pnl=-209.24 head=138953033 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:20:54,035 tick equity=790.76 pnl=-209.24 head=138953081 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:21:15,686 tick equity=790.76 pnl=-209.24 head=138953129 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:21:37,816 tick equity=790.76 pnl=-209.24 head=138953178 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:21:59,384 tick equity=790.76 pnl=-209.24 head=138953227 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:22:21,139 tick equity=790.76 pnl=-209.24 head=138953275 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:22:43,201 tick equity=790.76 pnl=-209.24 head=138953323 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:23:05,328 tick equity=790.76 pnl=-209.24 head=138953372 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:23:27,189 tick equity=790.76 pnl=-209.24 head=138953421 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:23:48,783 tick equity=790.76 pnl=-209.24 head=138953470 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:24:09,285 V3 filter error 0xb9b06949dffb672a2a0dc76b32e2d64e782febbe RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-13 01:24:10,534 tick equity=790.76 pnl=-209.24 head=138953518 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:24:32,124 tick equity=790.76 pnl=-209.24 head=138953566 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:24:51,417 V3 filter error 0xd392fc61934309f168cf7eb7a5c3132c7b46f253 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-13 01:24:54,961 tick equity=790.76 pnl=-209.24 head=138953614 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:25:16,781 tick equity=790.76 pnl=-209.24 head=138953665 v3=846.6 conf=990.82 gmgn=1000.0
+2026-12-13 01:25:33,550 V3 filter error 0xa03fa805f34b9eebeae0d0adaeda4113246b8f12 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-13 01:25:38,132 V3 {'ts': 1797096316, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1289cab2a09a0c5da3c8d117ca6c63098c697777', 'sym': 'OpenGrail', 'price': 1.01e-05, 'action': 'skip-7d'}
+2026-12-13 01:25:38,286 V3 {'ts': 1797096320, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x1289cab2a09a0c5da3c8d117ca6c63098c697777', 'sym': 'OpenGrail', 'price': 1.01e-05, 'action': 'skip-7d'}
