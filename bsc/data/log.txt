@@ -1,19 +1,3 @@
-2026-12-12 10:22:38,606 tick equity=790.76 pnl=-209.24 head=138833499 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:23:00,325 tick equity=790.76 pnl=-209.24 head=138833549 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:23:23,112 tick equity=790.76 pnl=-209.24 head=138833597 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:23:45,690 tick equity=790.76 pnl=-209.24 head=138833648 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:24:07,119 tick equity=790.76 pnl=-209.24 head=138833698 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:24:28,870 tick equity=790.76 pnl=-209.24 head=138833746 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:24:50,410 tick equity=790.76 pnl=-209.24 head=138833794 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:25:11,396 tick equity=790.76 pnl=-209.24 head=138833842 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:25:32,786 tick equity=790.76 pnl=-209.24 head=138833889 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:25:54,188 V3 {'ts': 1797042333, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x708832e065280a90b9466a1960eb098c69bf7777', 'sym': '上车', 'price': 9.554e-06, 'action': 'skip-7d'}
-2026-12-12 10:25:54,334 V3 {'ts': 1797042339, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x708832e065280a90b9466a1960eb098c69bf7777', 'sym': '上车', 'price': 9.554e-06, 'action': 'skip-7d'}
-2026-12-12 10:25:56,516 tick equity=790.76 pnl=-209.24 head=138833936 v3=847.04 conf=990.82 gmgn=1000.0
-2026-12-12 10:26:17,954 V3 {'ts': 1797042353, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x708832e065280a90b9466a1960eb098c69bf7777', 'sym': '上车', 'price': 8.857e-06, 'action': 'skip-7d'}
-2026-12-12 10:26:18,080 V3 {'ts': 1797042370, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x708832e065280a90b9466a1960eb098c69bf7777', 'sym': '上车', 'price': 8.857e-06, 'action': 'skip-7d'}
-2026-12-12 10:26:18,204 V3 {'ts': 1797042370, 'wallet': '0xc5606cde16fb8c39cc68d1d97700883ae951ff56', 'side': 'BUY', 'token': '0x708832e065280a90b9466a1960eb098c69bf7777', 'sym': '上车', 'price': 8.857e-06, 'action': 'skip-7d'}
-2026-12-12 10:26:19,849 tick equity=790.76 pnl=-209.24 head=138833989 v3=847.04 conf=990.82 gmgn=1000.0
 2026-12-12 10:26:42,559 tick equity=790.76 pnl=-209.24 head=138834041 v3=847.04 conf=990.82 gmgn=1000.0
 2026-12-12 10:27:05,342 tick equity=790.76 pnl=-209.24 head=138834091 v3=847.04 conf=990.82 gmgn=1000.0
 2026-12-12 10:27:29,090 tick equity=790.76 pnl=-209.24 head=138834142 v3=847.04 conf=990.82 gmgn=1000.0
@@ -298,3 +282,19 @@
 2026-12-12 11:44:06,286 V3 filter error 0x329ca263df30c3e506c39081403ec95d5942ece8 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
 2026-12-12 11:44:20,711 tick equity=790.76 pnl=-209.24 head=138844392 v3=847.04 conf=990.82 gmgn=1000.0
 2026-12-12 11:44:41,714 tick equity=790.76 pnl=-209.24 head=138844439 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:44:48,418 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
+2026-12-12 11:44:48,418 V3 filter: 15 wallets failed, retry in 600s
+2026-12-12 11:45:02,838 tick equity=790.76 pnl=-209.24 head=138844485 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:45:24,615 tick equity=790.76 pnl=-209.24 head=138844532 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:45:45,650 tick equity=790.76 pnl=-209.24 head=138844581 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:46:07,121 tick equity=790.76 pnl=-209.24 head=138844627 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:46:28,670 tick equity=790.76 pnl=-209.24 head=138844675 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:46:50,215 tick equity=790.76 pnl=-209.24 head=138844723 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:47:11,659 tick equity=790.76 pnl=-209.24 head=138844771 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:47:33,094 tick equity=790.76 pnl=-209.24 head=138844819 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:47:54,553 tick equity=790.76 pnl=-209.24 head=138844866 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:48:16,920 tick equity=790.76 pnl=-209.24 head=138844914 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:48:38,404 tick equity=790.76 pnl=-209.24 head=138844962 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:48:59,897 tick equity=790.76 pnl=-209.24 head=138845009 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:49:22,217 tick equity=790.76 pnl=-209.24 head=138845057 v3=847.04 conf=990.82 gmgn=1000.0
+2026-12-12 11:49:43,663 tick equity=790.76 pnl=-209.24 head=138845107 v3=847.04 conf=990.82 gmgn=1000.0
