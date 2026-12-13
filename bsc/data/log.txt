@@ -1,17 +1,3 @@
-2026-12-13 16:24:26,917 V3 filter error 0x329ca263df30c3e506c39081403ec95d5942ece8 RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-13 16:24:46,087 tick equity=790.76 pnl=-209.24 head=139073514 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:25:09,042 V3 filter error 0x8d2896de813ff8a46c852dbc9a4e84c53dfab46a RuntimeError eth_blockNumber failed: {'code': -32005, 'message': "You've reached your monthly quota limit. Please refer to our Pricing page (https://nodereal
-2026-12-13 16:25:09,042 V3 filter: 15 wallets failed, retry in 600s
-2026-12-13 16:25:09,680 tick equity=790.76 pnl=-209.24 head=139073563 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:25:31,747 tick equity=790.76 pnl=-209.24 head=139073616 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:25:54,445 tick equity=790.76 pnl=-209.24 head=139073665 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:26:17,595 tick equity=790.76 pnl=-209.24 head=139073715 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:26:39,929 tick equity=790.76 pnl=-209.24 head=139073766 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:27:01,181 V3 {'ts': 1797150404, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x0e3c2e8c3ff7d1d5928ca781c937ba803f077777', 'sym': '金羊', 'price': 3.727e-05, 'action': 'skip-7d'}
-2026-12-13 16:27:01,264 V3 {'ts': 1797150404, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x0e3c2e8c3ff7d1d5928ca781c937ba803f077777', 'sym': '金羊', 'price': 3.727e-05, 'action': 'skip-7d'}
-2026-12-13 16:27:01,394 V3 {'ts': 1797150404, 'wallet': '0x7dfd45e511a05d012d19264e2adf4acfe7717f1f', 'side': 'BUY', 'token': '0x0e3c2e8c3ff7d1d5928ca781c937ba803f077777', 'sym': '金羊', 'price': 3.727e-05, 'action': 'skip-7d'}
-2026-12-13 16:27:03,287 tick equity=790.76 pnl=-209.24 head=139073816 v3=846.6 conf=990.82 gmgn=1000.0
-2026-12-13 16:27:26,263 tick equity=790.76 pnl=-209.24 head=139073868 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-13 16:27:49,504 tick equity=790.76 pnl=-209.24 head=139073919 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-13 16:28:11,628 tick equity=790.76 pnl=-209.24 head=139073971 v3=846.6 conf=990.82 gmgn=1000.0
 2026-12-13 16:28:33,833 tick equity=790.76 pnl=-209.24 head=139074019 v3=846.6 conf=990.82 gmgn=1000.0
@@ -298,3 +284,17 @@
 2026-12-13 17:48:04,115 V3 filter: 15 wallets failed, retry in 600s
 2026-12-13 17:48:21,088 tick equity=790.76 pnl=-209.24 head=139084649 v3=846.05 conf=990.82 gmgn=1000.0
 2026-12-13 17:48:44,114 tick equity=790.76 pnl=-209.24 head=139084699 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:49:07,045 tick equity=790.76 pnl=-209.24 head=139084750 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:49:29,155 tick equity=790.76 pnl=-209.24 head=139084801 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:49:50,840 tick equity=790.76 pnl=-209.24 head=139084850 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:50:13,576 tick equity=790.76 pnl=-209.24 head=139084899 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:50:35,892 tick equity=790.76 pnl=-209.24 head=139084949 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:50:58,695 tick equity=790.76 pnl=-209.24 head=139084999 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:51:20,997 tick equity=790.76 pnl=-209.24 head=139085049 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:51:44,349 tick equity=790.76 pnl=-209.24 head=139085099 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:52:06,414 tick equity=790.76 pnl=-209.24 head=139085151 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:52:29,810 tick equity=790.76 pnl=-209.24 head=139085200 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:52:52,743 tick equity=790.76 pnl=-209.24 head=139085252 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:53:14,438 tick equity=790.76 pnl=-209.24 head=139085303 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:53:36,811 tick equity=790.76 pnl=-209.24 head=139085351 v3=846.05 conf=990.82 gmgn=1000.0
+2026-12-13 17:53:58,813 tick equity=790.76 pnl=-209.24 head=139085401 v3=846.05 conf=990.82 gmgn=1000.0
